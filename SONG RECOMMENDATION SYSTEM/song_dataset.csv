@@ -1,0 +1,260 @@
+song_id,song_name,artist,genre,rating,play_count,duration_sec,year,popularity
+S1000,Tum Hi Ho,Arijit Singh,Romantic,4.9,636485,152,2015,91
+S1001,Kesariya,Arijit Singh,Romantic,2.8,631732,171,2017,85
+S1002,Channa Mereya,Arijit Singh,Sad,4.8,125905,241,2013,92
+S1003,Raabta,Arijit Singh,Romantic,3.4,603893,123,1990,78
+S1004,Shayad,Arijit Singh,Romantic,3.1,831714,151,2017,60
+S1005,Tera Hone Laga Hoon,Atif Aslam,Romantic,3.5,977193,210,2002,62
+S1006,Sun Saathiya,Priya Saraiya,Romantic,2.5,856470,190,2000,77
+S1007,Phir Bhi Tumko Chaahunga,Arijit Singh,Romantic,4.7,433079,275,2010,92
+S1008,Jeene Laga Hoon,Atif Aslam,Romantic,2.7,856150,156,2023,52
+S1009,O Maahi,Arijit Singh,Romantic,2.7,326311,210,2019,81
+S1010,Apna Bana Le,Arijit Singh,Romantic,3.8,537418,162,2021,96
+S1011,Agar Tum Saath Ho,Alka Yagnik,Romantic,3.3,142566,148,2015,57
+S1012,Laal Ishq,Arijit Singh,Romantic,2.6,852151,125,2019,88
+S1013,Janam Janam,Arijit Singh,Romantic,4.7,564243,123,1991,84
+S1014,Soch Na Sake,Arijit Singh,Romantic,4.2,290942,149,2005,72
+S1015,Kal Ho Naa Ho,Sonu Nigam,Sad,4.0,783759,226,1993,62
+S1016,Pehla Nasha,Udit Narayan,Romantic,4.8,9775,131,2023,86
+S1017,Pehla Nasha,Sadhana Sargam,Romantic,3.2,580369,214,2015,82
+S1018,Dil Diyan Gallan,Atif Aslam,Romantic,4.7,963892,253,2022,72
+S1019,Gerua,Arijit Singh,Romantic,3.7,408356,178,2017,82
+S1020,Gerua,Antara Mitra,Romantic,2.6,207266,196,2012,96
+S1021,Tujhe Dekha To,Kumar Sanu,Romantic,3.6,419279,265,2001,72
+S1022,Tujhe Dekha To,Lata Mangeshkar,Romantic,3.5,589402,142,1991,89
+S1023,Baharon Phool Barsao,Lata Mangeshkar,Romantic,2.9,912531,274,2009,73
+S1024,Ajeeb Dastan Hai Yeh,Lata Mangeshkar,Romantic,4.3,733046,171,2016,84
+S1025,Kabhi Kabhi Mere Dil Mein,Mukesh,Romantic,2.6,996779,120,2014,52
+S1026,Tere Liye,Lata Mangeshkar,Romantic,4.3,967566,148,2001,78
+S1027,Tere Liye,Roop Kumar Rathod,Romantic,3.1,893968,159,1994,52
+S1028,Yeh Dosti,Kishore Kumar,Friendship,3.9,404096,196,1997,61
+S1029,Yeh Dosti,Manna Dey,Friendship,3.8,331959,265,2013,98
+S1030,Saagar Jaisi Aankhonwali,Kishore Kumar,Romantic,4.9,401311,138,1993,90
+S1031,Chura Liya Hai Tumne,Asha Bhosle,Romantic,4.9,709467,284,2022,76
+S1032,Iktara,Kavita Seth,Romantic,2.8,246787,252,2005,83
+S1033,Iktara,Amit Trivedi,Romantic,2.7,184078,260,2008,64
+S1034,Mere Sohneya,Sachet Tandon,Romantic,4.0,180309,261,2011,50
+S1035,Mere Sohneya,Parampara Thakur,Romantic,4.2,132485,196,2003,73
+S1036,Ranjha,B Praak,Sad,2.5,527743,201,2023,70
+S1037,Ranjha,Jasleen Royal,Sad,2.8,560022,165,2005,61
+S1038,Meri Jaan,Neeti Mohan,Romantic,3.3,939014,256,1996,86
+S1039,Zaalima,Arijit Singh,Romantic,2.6,91222,224,2010,58
+S1040,Zaalima,Harshdeep Kaur,Romantic,3.6,142814,206,2005,96
+S1041,Kabira,Tochi Raina,Romantic,3.3,903979,278,2004,80
+S1042,Kabira,Rekha Bhardwaj,Romantic,3.1,147896,159,2021,93
+S1043,Pyar Hua Iqrar Hua,Manna Dey,Romantic,2.8,988949,169,2006,96
+S1044,Pyar Hua Iqrar Hua,Lata Mangeshkar,Romantic,4.8,786301,265,2017,73
+S1045,Lag Ja Gale,Lata Mangeshkar,Romantic,3.8,842738,131,2008,64
+S1046,Pyar Kiya To Darna Kya,Lata Mangeshkar,Romantic,3.5,461540,233,2005,83
+S1047,Aapki Nazron Ne Samjha,Lata Mangeshkar,Romantic,2.8,442438,142,2005,63
+S1048,Dekha Ek Khwab,Kishore Kumar,Romantic,2.6,833350,199,2012,80
+S1049,Dekha Ek Khwab,Lata Mangeshkar,Romantic,4.1,351644,201,2010,55
+S1050,Mehndi Laga Ke Rakhna,Lata Mangeshkar,Wedding,4.3,620895,195,2021,90
+S1051,Bole Chudiyan,Alka Yagnik,Wedding,3.4,740928,170,2005,64
+S1052,Bole Chudiyan,Kavita Krishnamurthy,Wedding,4.9,565885,293,2016,53
+S1053,Bole Chudiyan,Udit Narayan,Wedding,2.5,253198,129,2013,58
+S1054,Bole Chudiyan,Sonu Nigam,Wedding,5.0,642384,236,2004,72
+S1055,Suraj Hua Maddham,Alka Yagnik,Romantic,3.6,77447,234,2011,69
+S1056,Suraj Hua Maddham,Sonu Nigam,Romantic,3.6,844115,130,1995,59
+S1057,Tera Ban Jaunga,Akhil Sachdeva,Romantic,3.0,517333,249,1991,57
+S1058,Tera Ban Jaunga,Tulsi Kumar,Romantic,4.4,967170,196,2011,79
+S1059,Tujh Mein Rab Dikhta Hai,Roop Kumar Rathod,Romantic,4.6,630463,299,2023,56
+S1060,Main Agar Kahoon,Sonu Nigam,Romantic,4.0,961288,245,2004,79
+S1061,Main Agar Kahoon,Shreya Ghoshal,Romantic,3.6,153560,146,2019,78
+S1062,Tum Se Hi,Mohit Chauhan,Romantic,3.5,800770,131,1992,79
+S1063,Kun Faya Kun,A.R. Rahman,Sufi,2.6,727999,201,2012,59
+S1064,Kun Faya Kun,Javed Ali,Sufi,4.2,754567,214,2020,72
+S1065,Kun Faya Kun,Mohit Chauhan,Sufi,4.9,568677,124,2019,54
+S1066,Nadaan Parindey,Mohit Chauhan,Rock,2.8,354713,228,2007,88
+S1067,Saadda Haq,Mohit Chauhan,Rock,4.8,864097,205,2023,94
+S1068,Tum Ho,Mohit Chauhan,Romantic,3.0,10168,265,2004,83
+S1069,Kabira (Encore),Arijit Singh,Romantic,4.9,120087,238,2023,88
+S1070,Kabira (Encore),Harshdeep Kaur,Romantic,3.1,863609,131,2018,91
+S1071,Galliyan,Ankit Tiwari,Romantic,2.5,441647,281,2010,55
+S1072,Sunn Raha Hai,Ankit Tiwari,Sad,3.4,953262,286,2014,57
+S1073,Mast Magan,Arijit Singh,Romantic,2.8,705802,166,2001,69
+S1074,Mast Magan,Chinmayi,Romantic,4.3,454616,204,2009,83
+S1075,Hamari Adhuri Kahani,Arijit Singh,Sad,4.0,632552,234,2004,50
+S1076,Ae Dil Hai Mushkil,Arijit Singh,Romantic,3.4,949494,295,2011,57
+S1077,Channa Mereya (Reprise),Arijit Singh,Sad,3.1,932877,262,1998,92
+S1078,Hawayein,Arijit Singh,Romantic,3.3,281430,209,2020,92
+S1079,Ghungroo,Arijit Singh,Dance,3.6,346245,265,1998,61
+S1080,Ghungroo,Shilpa Rao,Dance,4.7,290629,282,2019,75
+S1081,Kalank Title Track,Arijit Singh,Romantic,4.6,842355,232,2016,88
+S1082,Bekhayali,Sachet Tandon,Sad,2.6,931898,237,1990,91
+S1083,Tera Yaar Hoon Main,Arijit Singh,Friendship,3.7,604496,220,1998,59
+S1084,Tujhe Kitna Chahne Lage,Arijit Singh,Romantic,2.7,838491,201,1994,88
+S1085,Pachtaoge,Arijit Singh,Sad,3.4,247046,159,1992,91
+S1086,Shayad (Reprise),Arijit Singh,Romantic,4.2,172147,165,2020,55
+S1087,Pal,Arijit Singh,Romantic,4.5,256006,276,1992,94
+S1088,Khairiyat,Arijit Singh,Romantic,2.9,287726,255,1991,88
+S1089,Tera Hone Laga Hoon (Reprise),Atif Aslam,Romantic,4.3,670295,138,2016,59
+S1090,Jeena Jeena,Atif Aslam,Romantic,2.8,828987,223,2002,55
+S1091,Dil Meri Na Sune,Atif Aslam,Romantic,3.4,229523,252,2010,80
+S1092,Pehli Nazar Mein,Atif Aslam,Romantic,2.8,255882,155,1994,73
+S1093,Woh Lamhe,Atif Aslam,Sad,3.0,916635,185,2012,74
+S1094,Aadat,Atif Aslam,Sad,4.3,730311,192,2004,98
+S1095,Tu Jaane Na,Atif Aslam,Romantic,3.7,530868,127,1995,55
+S1096,Tera Hone Laga Hoon (Film Version),Atif Aslam,Romantic,4.6,12707,180,2012,54
+S1097,Kala Chashma,Amar Arshi,Dance,2.5,560534,240,2016,66
+S1098,Kala Chashma,Badshah,Dance,3.9,237182,168,2008,87
+S1099,Kala Chashma,Neha Kakkar,Dance,4.6,694929,142,2022,66
+S1100,Kar Gayi Chull,Badshah,Dance,4.8,624454,244,2020,82
+S1101,Kar Gayi Chull,Fazilpuria,Dance,3.3,710863,193,2007,73
+S1102,Kar Gayi Chull,Sukriti Kakar,Dance,2.5,429282,281,2012,92
+S1103,Kar Gayi Chull,Neha Kakkar,Dance,3.6,94869,140,1991,67
+S1104,Abhi Toh Party Shuru Hui Hai,Badshah,Dance,3.9,200798,122,2015,52
+S1105,Abhi Toh Party Shuru Hui Hai,Aastha Gill,Dance,3.0,263438,260,2018,80
+S1106,DJ Waley Babu,Badshah,Dance,4.1,333220,259,1996,72
+S1107,DJ Waley Babu,Aastha Gill,Dance,3.3,728607,280,2001,63
+S1108,Garmi,Badshah,Dance,3.6,823381,184,2011,72
+S1109,Garmi,Neha Kakkar,Dance,3.3,975161,158,2023,93
+S1110,Munni Badnaam Hui,Mamta Sharma,Item,2.9,21387,191,1996,93
+S1111,Munni Badnaam Hui,Aishwarya,Item,3.2,546230,163,2010,98
+S1112,Fevicol Se,Mamta Sharma,Item,4.8,450511,131,2016,70
+S1113,Fevicol Se,Wajid,Item,4.2,361074,125,2001,93
+S1114,Sheila Ki Jawani,Sunidhi Chauhan,Item,4.4,783617,182,2005,66
+S1115,Chikni Chameli,Shreya Ghoshal,Item,3.2,189816,121,1992,59
+S1116,Kajra Re,Alisha Chinai,Item,3.7,146210,184,2023,85
+S1117,Kajra Re,Shankar Mahadevan,Item,5.0,15022,257,2010,65
+S1118,Kajra Re,Javed Ali,Item,4.2,524358,139,2011,60
+S1119,London Thumakda,Labh Janjua,Dance,3.7,645295,169,2017,94
+S1120,London Thumakda,Sonu Kakkar,Dance,4.5,163146,273,2020,51
+S1121,London Thumakda,Neha Kakkar,Dance,2.7,259521,139,1995,97
+S1122,Nachde Ne Saare,Jasleen Royal,Dance,4.5,516423,244,1992,65
+S1123,Nachde Ne Saare,Harshdeep Kaur,Dance,3.0,475099,132,1994,51
+S1124,Nachde Ne Saare,Siddharth Mahadevan,Dance,4.2,575335,160,2022,89
+S1125,Gallan Goodiyaan,Yashita Sharma,Dance,3.9,684079,239,2007,68
+S1126,Gallan Goodiyaan,Manish Kumar Tipu,Dance,4.7,594530,262,1994,55
+S1127,Gallan Goodiyaan,Farhan Akhtar,Dance,2.9,921117,150,2003,87
+S1128,Gallan Goodiyaan,Shankar Mahadevan,Dance,4.8,971753,123,1990,64
+S1129,Gallan Goodiyaan,Sukhwinder Singh,Dance,4.8,531633,232,1993,65
+S1130,Morni Banke,Guru Randhawa,Dance,4.3,182091,191,2014,94
+S1131,Morni Banke,Neha Kakkar,Dance,4.8,347836,250,2013,65
+S1132,Dil Chori,Yo Yo Honey Singh,Dance,4.7,717392,293,2022,61
+S1133,High Heels,Meet Bros,Dance,5.0,993394,184,2006,50
+S1134,High Heels,Jaz Dhami,Dance,3.6,338878,126,2019,70
+S1135,High Heels,Anu Malik,Dance,4.3,51126,134,2019,72
+S1136,Ban Ja Rani,Guru Randhawa,Romantic,4.9,544025,209,2003,90
+S1137,Tareefan,Badshah,Dance,4.1,408317,199,1997,84
+S1138,Tareefan,QARAN,Dance,5.0,250570,170,1990,61
+S1139,Tere Bin,Rahat Fateh Ali Khan,Romantic,4.5,415961,244,1996,91
+S1140,Afreen Afreen,Rahat Fateh Ali Khan,Sufi,4.9,483488,139,2020,54
+S1141,Afreen Afreen,Momina Mustehsan,Sufi,3.5,243866,252,1992,74
+S1142,Mere Rashke Qamar,Nusrat Fateh Ali Khan,Qawwali,4.0,934194,281,1998,85
+S1143,Mere Rashke Qamar,Rahat Fateh Ali Khan,Qawwali,4.5,857590,178,2000,84
+S1144,Tajdar-e-Haram,Atif Aslam,Qawwali,4.7,763802,251,2000,59
+S1145,Ae Watan,Arijit Singh,Patriotic,3.3,818387,286,2018,86
+S1146,Maa Tujhe Salaam,A.R. Rahman,Patriotic,4.4,376092,180,2008,83
+S1147,Vande Mataram,A.R. Rahman,Patriotic,3.8,824600,267,2017,93
+S1148,Sandese Aate Hain,Sonu Nigam,Patriotic,2.9,478614,146,2022,55
+S1149,Sandese Aate Hain,Roop Kumar Rathod,Patriotic,3.2,308659,271,1999,52
+S1150,Koi Mil Gaya,Udit Narayan,Dance,3.7,259361,292,1990,65
+S1151,Koi Mil Gaya,Alka Yagnik,Dance,4.6,447430,203,2020,57
+S1152,Koi Kahe Kehta Rahe,Shaan,Dance,3.5,158100,123,2015,51
+S1153,Koi Kahe Kehta Rahe,Shankar Mahadevan,Dance,4.6,403439,262,2011,78
+S1154,Koi Kahe Kehta Rahe,KK,Dance,3.4,313442,202,2023,85
+S1155,It's The Time To Disco,Vishal-Shekhar,Dance,3.0,324165,196,2023,77
+S1156,It's The Time To Disco,KK,Dance,4.1,713006,182,2005,68
+S1157,It's The Time To Disco,Shaan,Dance,2.8,230440,247,2011,68
+S1158,It's The Time To Disco,Loy Mendonsa,Dance,3.7,682114,251,2023,52
+S1159,Dhoom Machale,Sunidhi Chauhan,Dance,4.7,953973,261,2018,77
+S1160,Dus Bahane,KK,Dance,4.7,782617,149,2000,61
+S1161,Dus Bahane,Shaan,Dance,2.7,935349,130,2008,96
+S1162,Dus Bahane,Tulsi Kumar,Dance,4.1,858689,172,2020,98
+S1163,Badtameez Dil,Benny Dayal,Dance,3.3,181088,120,2004,85
+S1164,Balam Pichkari,Vishal Dadlani,Dance,2.8,909436,212,2015,76
+S1165,Balam Pichkari,Shalmali Kholgade,Dance,3.3,680781,234,1996,80
+S1166,Nagada Sang Dhol,Shreya Ghoshal,Dance,4.7,630314,290,2013,97
+S1167,Nagada Sang Dhol,Osman Mir,Dance,3.4,623479,263,2023,63
+S1168,Navrai Majhi,Sunidhi Chauhan,Wedding,4.5,980988,279,1998,68
+S1169,Navrai Majhi,Swanand Kirkire,Wedding,3.9,950152,150,2002,80
+S1170,Sadi Gali,Lehmber Hussainpuri,Dance,2.8,576359,259,2015,55
+S1171,Why This Kolaveri Di,Dhanush,Dance,3.8,309741,147,1992,99
+S1172,Senorita,Farhan Akhtar,Dance,4.1,866508,242,2022,76
+S1173,Senorita,Hrithik Roshan,Dance,4.0,565145,207,2003,79
+S1174,Senorita,Abhay Deol,Dance,2.9,383826,182,2014,95
+S1175,Senorita,Maria del Mar Fernandez,Dance,4.5,996787,246,2010,74
+S1176,Dil To Pagal Hai,Lata Mangeshkar,Romantic,3.9,987463,141,2002,92
+S1177,Dil To Pagal Hai,Udit Narayan,Romantic,2.7,643362,153,2020,52
+S1178,Chand Chupa Badal Mein,Alka Yagnik,Romantic,2.5,271679,148,1992,62
+S1179,Chand Chupa Badal Mein,Udit Narayan,Romantic,4.9,131910,201,2011,50
+S1180,Humko Humise Chura Lo,Lata Mangeshkar,Romantic,4.7,798811,194,2008,52
+S1181,Humko Humise Chura Lo,Udit Narayan,Romantic,2.9,950255,292,2020,96
+S1182,Saathiya,Tamil-Hindi Version,Romantic,5.0,864901,134,1990,56
+S1183,Saibo,Shreya Ghoshal,Romantic,4.4,12368,157,2010,70
+S1184,Saibo,Tochi Raina,Romantic,4.3,867996,213,2007,97
+S1185,Tere Bina,A.R. Rahman,Romantic,4.6,545197,260,2003,63
+S1186,Tere Bina,Chinmayi,Romantic,3.4,175806,201,2017,59
+S1187,Jaane Nahin Denge Tujhe,Sonu Nigam,Sad,3.6,632857,166,2004,55
+S1188,Abhi Mujh Mein Kahin,Sonu Nigam,Sad,3.1,529840,151,1997,80
+S1189,Kya Mujhe Pyaar Hai,K.K.,Romantic,2.9,439183,293,1997,88
+S1190,Tu Hi Meri Shab Hai,K.K.,Romantic,3.7,754760,234,1992,74
+S1191,Zara Sa,K.K.,Romantic,3.8,396405,259,2017,85
+S1192,Dil Ibaadat,K.K.,Romantic,3.5,879002,295,2018,95
+S1193,Alvida,K.K.,Sad,3.1,282845,262,2012,62
+S1194,Tanhayee,Sonu Nigam,Sad,4.9,347971,200,2017,90
+S1195,Mitwa,Shankar Mahadevan,Romantic,4.7,898995,248,2005,81
+S1196,Mitwa,Caralisa Monteiro,Romantic,4.3,646780,222,2001,95
+S1197,Maahi Ve,Sukhwinder Singh,Wedding,3.3,63334,173,2021,83
+S1198,Maahi Ve,Sonu Nigam,Wedding,2.9,163147,164,2006,64
+S1199,Maahi Ve,Madhushree,Wedding,3.5,548291,140,2001,97
+S1200,Maahi Ve,Udit Narayan,Wedding,3.8,816018,243,1996,97
+S1201,Chaiyya Chaiyya,Sukhwinder Singh,Dance,4.7,346199,255,2004,79
+S1202,Chaiyya Chaiyya,Sapna Awasthi,Dance,4.1,279475,135,2022,51
+S1203,Jai Ho,A.R. Rahman,Dance,2.8,771512,298,2007,56
+S1204,Jai Ho,Sukhwinder Singh,Dance,4.3,543367,208,2008,98
+S1205,Jai Ho,Tanvi Shah,Dance,3.2,317121,147,2008,87
+S1206,O Re Piya,Rahat Fateh Ali Khan,Romantic,3.9,772099,155,2021,91
+S1207,Ajj Din Chadheya,Rahat Fateh Ali Khan,Romantic,3.3,900545,242,2008,70
+S1208,Hosanna,Leon D'Souza,Romantic,2.5,435613,229,2020,84
+S1209,Hosanna,Suzanne D'Mello,Romantic,4.3,533937,205,1994,58
+S1210,Hosanna,Vijay Prakash,Romantic,3.6,391060,233,2003,94
+S1211,Tum Mile,Neeraj Shridhar,Romantic,3.8,675772,126,2022,95
+S1212,Tum Mile,Pritam,Romantic,3.0,596143,264,1999,94
+S1213,Pee Loon,Mohit Chauhan,Romantic,2.7,354827,198,1999,63
+S1214,Tere Mast Mast Do Nain,Rahat Fateh Ali Khan,Romantic,3.1,600330,139,2010,85
+S1215,Sajdaa,Rahat Fateh Ali Khan,Devotional,3.4,582140,155,2012,99
+S1216,Sajdaa,Richa Sharma,Devotional,3.4,22840,268,2006,67
+S1217,Chithiyan Kalaiyan,Meet Bros Anjjan,Romantic,4.3,485688,182,2022,63
+S1218,Sooraj Dooba Hain,Arijit Singh,Dance,5.0,144214,238,2002,52
+S1219,Sooraj Dooba Hain,Aditi Singh Sharma,Dance,3.7,814560,262,2004,81
+S1220,Nashe Si Chadh Gayi,Arijit Singh,Dance,2.7,924848,292,2014,89
+S1221,Nashe Si Chadh Gayi,Caralisa Monteiro,Dance,4.4,642639,151,2002,77
+S1222,Sweety Tera Drama,Dev Negi,Dance,2.6,822222,173,1995,92
+S1223,Sweety Tera Drama,Pawni Pandey,Dance,3.9,778114,219,2004,72
+S1224,Sweety Tera Drama,Shraddha Pandit,Dance,2.9,293897,155,2002,99
+S1225,Dilbar,Neha Kakkar,Dance,3.6,295519,235,2006,83
+S1226,Dilbar,Dhvani Bhanushali,Dance,3.9,108186,209,2014,50
+S1227,Dilbar,Ikka,Dance,4.6,476463,263,1990,78
+S1228,O Saathi,Atif Aslam,Romantic,3.9,929957,145,1996,75
+S1229,Jeene Laga Hoon (Duet),Atif Aslam,Romantic,3.9,456691,240,2015,75
+S1230,Jeene Laga Hoon (Duet),Shreya Ghoshal,Romantic,3.3,451439,267,2003,91
+S1231,Tu Hi Haqeeqat,Javed Ali,Romantic,4.9,558869,201,2003,61
+S1232,Tum Jo Aaye,Rahat Fateh Ali Khan,Romantic,4.1,207306,188,2012,85
+S1233,Tum Jo Aaye,Tulsi Kumar,Romantic,4.6,996255,285,1993,67
+S1234,I Love You,Ash King,Romantic,4.3,372008,178,1991,92
+S1235,Tum Hi Ho Bandhu,Neeraj Shridhar,Dance,4.3,340702,141,1990,95
+S1236,Tum Hi Ho Bandhu,Kavita Seth,Dance,4.6,929384,132,2002,73
+S1237,Daaru Desi,Benny Dayal,Dance,3.8,114751,168,2012,61
+S1238,Daaru Desi,Shalmali Kholgade,Dance,4.8,568765,278,1991,56
+S1239,Subhanallah,Sreerama Chandra,Romantic,3.6,521265,264,2020,72
+S1240,Subhanallah,Shilpa Rao,Romantic,4.6,472092,246,1998,72
+S1241,Muskurane,Arijit Singh,Romantic,2.9,870486,260,2014,73
+S1242,Samjhawan,Arijit Singh,Romantic,3.5,840847,253,2003,74
+S1243,Samjhawan,Shreya Ghoshal,Romantic,2.5,17296,224,2021,91
+S1244,Sun Saathiya,Priya Saraiya,Romantic,4.6,635150,128,2009,60
+S1245,Sun Saathiya,Divya Kumar,Romantic,3.6,798256,125,2009,57
+S1246,Hasi,Ami Mishra,Romantic,3.0,524114,154,2004,52
+S1247,Hasi,Shreya Ghoshal,Romantic,2.8,409844,142,2012,66
+S1248,Bolna,Arijit Singh,Romantic,3.8,529512,134,1999,77
+S1249,Bolna,Asees Kaur,Romantic,5.0,906337,245,2011,89
+S1250,Janam Janam (Reprise),Arijit Singh,Romantic,3.4,147135,150,2005,75
+S1251,Humsafar,Akhil Sachdeva,Romantic,2.7,876984,252,1999,78
+S1252,Kaun Tujhe,Palak Muchhal,Romantic,3.3,588282,220,2019,54
+S1253,Raabta (Title Track),Nikhita Gandhi,Romantic,4.7,670893,200,2013,64
+S1254,Main Rahoon Ya Na Rahoon,Armaan Malik,Romantic,4.2,143138,157,1990,63
+S1255,Sab Tera,Armaan Malik,Romantic,3.1,190481,288,2020,89
+S1256,Sab Tera,Shraddha Kapoor,Romantic,3.9,181885,142,2016,51
+S1257,Tera Ban Jaunga (Reprise),Akhil Sachdeva,Romantic,3.4,582194,213,2022,91
+S1258,Tera Ban Jaunga (Reprise),Tulsi Kumar,Romantic,4.0,447806,136,2000,92

@@ -1,0 +1,1001 @@
+area_sqft,bedrooms,bathrooms,floors,age_years,parking,city,house_type,furnishing,price
+3674,2,2,18,12,1,Kolkata,Villa,Furnished,20833000
+1360,1,1,11,24,0,Bangalore,Apartment,Semi-Furnished,8293000
+1794,2,2,12,16,1,Chennai,Apartment,Unfurnished,8423000
+1630,1,1,10,21,0,Kolkata,Apartment,Unfurnished,6549000
+1595,4,3,4,21,1,Bangalore,Independent House,Semi-Furnished,11426000
+3592,4,3,0,9,2,Kolkata,Independent House,Furnished,18288000
+2138,5,4,2,20,0,Mumbai,Independent House,Semi-Furnished,18743000
+2669,2,2,18,11,2,Kolkata,Villa,Semi-Furnished,14922000
+966,5,5,6,14,2,Pune,Independent House,Semi-Furnished,6513000
+1738,2,1,11,20,1,Delhi,Villa,Semi-Furnished,14110000
+830,5,4,14,9,0,Kolkata,Independent House,Furnished,5164000
+1982,3,3,4,13,2,Hyderabad,Villa,Semi-Furnished,13462000
+2635,3,3,14,12,1,Bangalore,Independent House,Furnished,18819000
+3944,3,2,7,4,0,Kolkata,Independent House,Semi-Furnished,18868000
+3671,3,2,9,5,0,Delhi,Apartment,Unfurnished,23546000
+3419,1,1,15,23,2,Pune,Independent House,Furnished,18665000
+630,3,2,7,1,0,Mumbai,Independent House,Unfurnished,5362000
+2185,4,4,0,21,2,Bangalore,Apartment,Semi-Furnished,14511000
+3880,4,4,11,16,0,Chennai,Villa,Semi-Furnished,23157000
+1269,1,1,4,3,1,Delhi,Apartment,Semi-Furnished,8614000
+2891,3,3,2,13,2,Chennai,Apartment,Furnished,15049000
+2015,3,2,0,9,2,Delhi,Villa,Unfurnished,16541000
+3985,3,2,3,2,0,Delhi,Independent House,Furnished,30788000
+3353,5,5,7,24,0,Pune,Villa,Furnished,21114000
+2933,2,2,2,2,2,Pune,Independent House,Semi-Furnished,16115000
+1715,5,5,9,14,0,Pune,Independent House,Unfurnished,9577000
+1455,2,2,1,5,1,Kolkata,Villa,Semi-Furnished,8039000
+2824,3,3,10,16,0,Hyderabad,Apartment,Furnished,15547000
+1684,3,2,9,11,1,Delhi,Villa,Semi-Furnished,14662000
+959,5,4,13,21,1,Bangalore,Independent House,Unfurnished,7008000
+3885,5,4,6,19,1,Chennai,Villa,Semi-Furnished,23462000
+521,2,1,1,23,1,Pune,Villa,Unfurnished,3039000
+2800,4,4,8,28,1,Kolkata,Independent House,Unfurnished,12825000
+1247,2,2,15,10,0,Pune,Apartment,Semi-Furnished,6723000
+3404,5,5,12,24,1,Chennai,Villa,Furnished,21792000
+974,5,5,8,3,0,Chennai,Independent House,Semi-Furnished,6513000
+1582,1,1,19,25,1,Delhi,Independent House,Furnished,11963000
+3058,5,4,3,27,2,Pune,Villa,Furnished,19470000
+2547,1,1,9,25,1,Chennai,Apartment,Semi-Furnished,11804000
+3247,4,3,11,5,2,Hyderabad,Villa,Furnished,23310000
+1475,2,1,16,0,1,Hyderabad,Apartment,Furnished,8434000
+2306,2,1,13,19,1,Pune,Apartment,Semi-Furnished,11314000
+689,1,1,13,22,1,Kolkata,Apartment,Semi-Furnished,3248000
+3505,2,2,1,27,2,Chennai,Apartment,Semi-Furnished,16789000
+3234,5,4,19,15,2,Delhi,Villa,Furnished,28906000
+3505,3,2,10,14,1,Delhi,Independent House,Unfurnished,24571000
+1062,1,1,15,16,0,Kolkata,Independent House,Furnished,5003000
+2399,2,2,18,7,1,Delhi,Independent House,Unfurnished,17283000
+1767,1,1,5,27,2,Mumbai,Independent House,Semi-Furnished,14635000
+3379,1,1,18,25,1,Pune,Independent House,Unfurnished,16124000
+2028,3,2,4,11,2,Delhi,Independent House,Semi-Furnished,15227000
+3702,5,4,3,26,2,Hyderabad,Villa,Semi-Furnished,24793000
+1146,1,1,14,21,2,Chennai,Apartment,Unfurnished,5259000
+2568,2,1,3,20,1,Bangalore,Independent House,Semi-Furnished,17629000
+3388,4,4,19,9,2,Kolkata,Villa,Unfurnished,18628000
+2714,1,1,9,26,2,Bangalore,Independent House,Semi-Furnished,18478000
+1797,1,1,2,14,1,Delhi,Independent House,Furnished,13539000
+2935,3,2,4,29,2,Bangalore,Apartment,Furnished,19251000
+1100,5,4,5,8,1,Bangalore,Apartment,Semi-Furnished,8226000
+2863,4,3,7,1,2,Mumbai,Apartment,Semi-Furnished,22717000
+2561,2,2,6,4,0,Hyderabad,Independent House,Unfurnished,14090000
+741,4,4,9,5,0,Kolkata,Independent House,Furnished,4546000
+2541,2,2,5,6,2,Hyderabad,Independent House,Unfurnished,14387000
+3324,5,5,13,20,0,Mumbai,Apartment,Semi-Furnished,25740000
+3917,2,2,3,24,1,Mumbai,Villa,Semi-Furnished,36793000
+3112,3,2,12,0,0,Bangalore,Independent House,Unfurnished,20511000
+3445,3,3,19,22,2,Pune,Independent House,Semi-Furnished,18327000
+1863,3,3,16,25,2,Chennai,Independent House,Furnished,10060000
+2639,3,3,6,6,1,Chennai,Villa,Unfurnished,16189000
+1890,4,3,3,19,2,Bangalore,Independent House,Furnished,13896000
+3503,5,4,13,24,1,Chennai,Villa,Furnished,22479000
+1978,2,1,2,29,0,Mumbai,Independent House,Furnished,16773000
+3999,2,1,4,11,0,Hyderabad,Villa,Unfurnished,25381000
+3056,3,3,15,15,1,Chennai,Independent House,Semi-Furnished,15455000
+1275,3,3,19,15,1,Kolkata,Apartment,Furnished,6285000
+534,1,1,3,10,2,Bangalore,Apartment,Furnished,3661000
+2753,5,4,1,20,0,Pune,Apartment,Furnished,14080000
+3652,4,4,17,3,1,Bangalore,Apartment,Semi-Furnished,23615000
+2455,2,2,18,12,0,Delhi,Independent House,Semi-Furnished,17677000
+2085,1,1,18,6,1,Bangalore,Apartment,Unfurnished,12759000
+3959,1,1,16,3,0,Mumbai,Villa,Semi-Furnished,37148000
+3573,2,1,13,14,2,Hyderabad,Apartment,Unfurnished,18500000
+1521,4,3,18,18,0,Hyderabad,Apartment,Unfurnished,7989000
+3961,1,1,12,8,0,Kolkata,Apartment,Unfurnished,15992000
+3113,1,1,11,10,0,Chennai,Independent House,Unfurnished,15887000
+1629,5,5,5,7,0,Mumbai,Apartment,Unfurnished,12926000
+2000,4,3,3,0,0,Delhi,Villa,Furnished,17701000
+1202,1,1,18,22,2,Mumbai,Apartment,Semi-Furnished,8948000
+2949,4,4,15,24,1,Bangalore,Apartment,Furnished,19541000
+3277,2,2,12,23,0,Mumbai,Apartment,Unfurnished,24021000
+2079,3,3,3,7,2,Mumbai,Villa,Semi-Furnished,20099000
+661,1,1,16,12,0,Kolkata,Apartment,Furnished,2157000
+701,5,4,0,21,0,Delhi,Villa,Furnished,7138000
+2481,2,2,17,26,1,Bangalore,Villa,Unfurnished,18095000
+1495,4,4,19,3,0,Pune,Apartment,Furnished,7708000
+2817,2,2,16,7,2,Kolkata,Villa,Furnished,15409000
+1315,1,1,14,2,2,Pune,Independent House,Furnished,7833000
+3842,4,4,10,28,1,Kolkata,Apartment,Furnished,17545000
+955,3,3,12,8,0,Hyderabad,Apartment,Furnished,5718000
+1775,2,2,0,28,2,Kolkata,Villa,Unfurnished,9703000
+1516,1,1,16,1,0,Chennai,Villa,Unfurnished,9087000
+2843,5,4,5,1,0,Mumbai,Apartment,Furnished,23758000
+3267,4,3,3,27,0,Hyderabad,Independent House,Unfurnished,17866000
+837,2,1,19,12,1,Delhi,Villa,Unfurnished,7075000
+1378,2,2,15,14,0,Pune,Villa,Semi-Furnished,7917000
+1576,3,2,14,27,2,Kolkata,Independent House,Furnished,8078000
+1291,3,2,14,22,0,Mumbai,Independent House,Unfurnished,10535000
+2764,5,5,5,11,2,Delhi,Apartment,Unfurnished,18811000
+1263,5,5,14,25,0,Chennai,Independent House,Furnished,7770000
+2735,1,1,13,3,2,Delhi,Apartment,Semi-Furnished,18398000
+879,1,1,10,25,2,Mumbai,Independent House,Furnished,7854000
+992,5,5,6,7,0,Chennai,Villa,Semi-Furnished,7778000
+3612,5,4,8,8,0,Delhi,Apartment,Furnished,25551000
+1680,4,4,15,22,2,Chennai,Apartment,Furnished,8817000
+2562,3,3,4,4,1,Kolkata,Apartment,Furnished,12090000
+564,1,1,19,23,0,Kolkata,Independent House,Furnished,2449000
+3068,3,3,9,19,1,Mumbai,Villa,Semi-Furnished,29593000
+1867,3,2,17,17,0,Mumbai,Apartment,Semi-Furnished,14214000
+1652,5,5,2,10,0,Chennai,Apartment,Unfurnished,8274000
+2527,4,4,12,14,0,Bangalore,Apartment,Furnished,16656000
+3195,2,1,10,27,0,Hyderabad,Apartment,Semi-Furnished,16531000
+1995,4,4,16,21,1,Delhi,Villa,Semi-Furnished,17145000
+3634,4,3,12,8,0,Delhi,Independent House,Semi-Furnished,26630000
+1662,3,2,5,16,2,Bangalore,Villa,Furnished,14429000
+2022,4,3,16,26,2,Bangalore,Apartment,Unfurnished,12302000
+3140,1,1,12,25,1,Bangalore,Villa,Semi-Furnished,23680000
+891,3,2,18,11,0,Pune,Apartment,Furnished,5104000
+2198,1,1,18,6,2,Pune,Independent House,Semi-Furnished,11204000
+918,2,2,9,9,1,Chennai,Independent House,Semi-Furnished,5357000
+2836,3,2,2,24,0,Pune,Independent House,Unfurnished,14008000
+878,2,1,13,25,2,Kolkata,Apartment,Semi-Furnished,4188000
+2296,3,2,18,24,2,Kolkata,Villa,Semi-Furnished,12379000
+2778,5,4,4,9,1,Mumbai,Independent House,Furnished,25223000
+3565,4,3,4,26,0,Chennai,Apartment,Furnished,18165000
+2588,5,5,19,12,0,Delhi,Apartment,Unfurnished,17628000
+3599,2,1,16,18,2,Hyderabad,Villa,Furnished,24652000
+2682,4,3,9,10,2,Mumbai,Independent House,Furnished,23982000
+700,3,3,4,12,2,Delhi,Apartment,Unfurnished,4967000
+2363,4,4,3,20,0,Delhi,Villa,Semi-Furnished,20426000
+1279,1,1,5,7,1,Chennai,Independent House,Unfurnished,6396000
+3477,4,3,3,7,1,Bangalore,Villa,Furnished,28296000
+3604,1,1,6,3,0,Bangalore,Villa,Unfurnished,26823000
+3619,4,3,6,14,1,Mumbai,Apartment,Semi-Furnished,27382000
+1002,1,1,17,27,2,Bangalore,Apartment,Unfurnished,5687000
+2954,2,2,2,10,1,Delhi,Apartment,Furnished,20120000
+2251,5,5,0,10,1,Bangalore,Villa,Furnished,19117000
+1304,3,2,3,0,1,Pune,Apartment,Unfurnished,6568000
+2646,4,4,5,16,2,Bangalore,Villa,Semi-Furnished,21167000
+3231,5,4,8,14,0,Delhi,Villa,Unfurnished,26855000
+2395,3,3,13,19,2,Chennai,Apartment,Semi-Furnished,11949000
+3273,3,3,11,5,0,Mumbai,Independent House,Semi-Furnished,27402000
+2070,1,1,19,23,0,Hyderabad,Independent House,Unfurnished,11190000
+1460,2,1,3,21,0,Bangalore,Independent House,Semi-Furnished,9921000
+3160,2,2,11,27,1,Kolkata,Villa,Furnished,17943000
+1985,5,4,9,24,1,Kolkata,Villa,Unfurnished,11156000
+3190,2,1,6,14,0,Delhi,Villa,Semi-Furnished,25992000
+1528,4,3,2,8,0,Hyderabad,Apartment,Furnished,8659000
+3789,2,1,13,13,1,Hyderabad,Villa,Unfurnished,23448000
+1002,5,5,9,17,2,Pune,Apartment,Furnished,6301000
+3314,2,1,15,25,0,Hyderabad,Apartment,Furnished,17976000
+897,4,3,15,16,2,Kolkata,Independent House,Furnished,5529000
+1370,1,1,9,17,1,Chennai,Independent House,Semi-Furnished,7082000
+3342,5,4,12,4,0,Delhi,Independent House,Unfurnished,24759000
+892,1,1,5,19,2,Delhi,Apartment,Unfurnished,5644000
+706,1,1,11,19,2,Bangalore,Apartment,Semi-Furnished,4747000
+1538,1,1,8,8,2,Bangalore,Apartment,Unfurnished,9336000
+2381,3,2,12,10,1,Bangalore,Villa,Furnished,19458000
+3439,3,3,3,23,1,Kolkata,Apartment,Unfurnished,14566000
+1984,1,1,10,21,2,Kolkata,Independent House,Semi-Furnished,9414000
+1363,5,4,19,0,2,Kolkata,Independent House,Furnished,8287000
+3290,4,4,17,17,1,Kolkata,Apartment,Semi-Furnished,14624000
+3812,4,4,10,5,2,Kolkata,Apartment,Furnished,17845000
+1063,2,2,3,26,2,Kolkata,Independent House,Furnished,6170000
+1520,5,5,17,1,1,Chennai,Apartment,Unfurnished,8515000
+595,3,2,0,14,2,Kolkata,Independent House,Furnished,3792000
+2423,1,1,6,28,2,Hyderabad,Villa,Semi-Furnished,15527000
+2257,2,2,5,25,2,Hyderabad,Independent House,Unfurnished,12933000
+3032,4,3,14,20,1,Pune,Villa,Semi-Furnished,18636000
+3978,3,3,17,13,2,Chennai,Apartment,Furnished,20183000
+2778,3,3,10,4,1,Bangalore,Apartment,Semi-Furnished,17451000
+3296,1,1,19,5,1,Mumbai,Villa,Semi-Furnished,30980000
+2178,4,3,14,5,0,Kolkata,Apartment,Furnished,9477000
+3742,5,4,15,29,0,Pune,Villa,Unfurnished,21999000
+1040,3,2,6,21,2,Mumbai,Apartment,Semi-Furnished,8107000
+1559,1,1,9,29,1,Hyderabad,Independent House,Furnished,9574000
+3072,5,4,11,17,0,Pune,Apartment,Unfurnished,14700000
+1683,4,3,13,13,2,Pune,Independent House,Unfurnished,8975000
+2222,3,3,4,9,0,Delhi,Independent House,Unfurnished,16016000
+3814,5,5,17,13,0,Hyderabad,Villa,Semi-Furnished,25332000
+3657,5,5,4,12,1,Hyderabad,Apartment,Semi-Furnished,19910000
+2319,5,5,2,29,1,Chennai,Villa,Semi-Furnished,14585000
+3125,3,3,4,2,0,Pune,Apartment,Unfurnished,15030000
+3229,3,2,16,29,0,Kolkata,Independent House,Semi-Furnished,14868000
+3104,2,2,18,5,1,Hyderabad,Independent House,Furnished,18947000
+2097,4,4,18,28,2,Pune,Apartment,Semi-Furnished,10124000
+3560,1,1,11,7,1,Chennai,Apartment,Semi-Furnished,16999000
+3193,5,5,8,11,0,Kolkata,Villa,Unfurnished,17601000
+1295,2,2,0,12,2,Chennai,Apartment,Semi-Furnished,6645000
+1551,1,1,17,10,0,Delhi,Apartment,Furnished,10732000
+2143,2,2,3,11,2,Kolkata,Apartment,Unfurnished,9314000
+1863,3,2,9,0,0,Pune,Villa,Furnished,12683000
+2481,5,4,6,16,2,Hyderabad,Apartment,Unfurnished,13255000
+1854,1,1,0,15,2,Hyderabad,Independent House,Unfurnished,10362000
+2163,1,1,16,10,0,Pune,Villa,Semi-Furnished,12412000
+2029,1,1,1,12,2,Pune,Villa,Furnished,12410000
+2538,1,1,10,17,1,Pune,Independent House,Unfurnished,12730000
+3919,1,1,8,10,0,Bangalore,Independent House,Semi-Furnished,26442000
+1996,2,2,6,27,1,Kolkata,Independent House,Unfurnished,9019000
+3802,5,4,16,11,0,Hyderabad,Apartment,Unfurnished,19734000
+2737,3,2,16,5,2,Kolkata,Independent House,Unfurnished,12968000
+3796,3,2,1,8,2,Chennai,Apartment,Unfurnished,17617000
+1908,3,3,5,15,2,Hyderabad,Villa,Unfurnished,12757000
+1900,3,3,13,3,0,Bangalore,Villa,Unfurnished,14332000
+1806,2,2,5,2,1,Pune,Independent House,Semi-Furnished,10221000
+3180,4,4,1,27,1,Delhi,Apartment,Unfurnished,20454000
+3175,5,5,0,15,0,Pune,Independent House,Furnished,18289000
+1472,1,1,9,23,0,Pune,Independent House,Semi-Furnished,7045000
+2268,4,4,4,26,1,Bangalore,Apartment,Furnished,15232000
+1782,3,2,1,25,1,Kolkata,Independent House,Unfurnished,8514000
+3930,4,3,15,29,1,Hyderabad,Villa,Furnished,27160000
+1209,5,4,1,24,1,Pune,Independent House,Unfurnished,6583000
+1979,1,1,9,11,0,Hyderabad,Apartment,Unfurnished,9981000
+1934,1,1,1,10,0,Mumbai,Apartment,Semi-Furnished,14075000
+1148,5,5,15,4,2,Chennai,Villa,Semi-Furnished,8333000
+817,5,5,15,24,1,Kolkata,Apartment,Unfurnished,4583000
+3796,3,3,18,17,2,Hyderabad,Apartment,Semi-Furnished,20340000
+1757,1,1,6,18,0,Delhi,Villa,Furnished,14934000
+1183,4,3,11,22,0,Chennai,Independent House,Semi-Furnished,6379000
+1163,2,2,14,22,2,Delhi,Villa,Semi-Furnished,10142000
+2498,2,2,7,5,1,Pune,Independent House,Furnished,13978000
+3945,5,5,5,21,1,Chennai,Villa,Semi-Furnished,23396000
+2131,3,3,9,17,1,Hyderabad,Independent House,Unfurnished,12476000
+1995,2,1,2,25,1,Chennai,Villa,Furnished,12268000
+3804,1,1,18,5,2,Pune,Independent House,Unfurnished,19680000
+1636,5,5,16,3,2,Bangalore,Villa,Furnished,14461000
+2353,4,4,6,11,0,Kolkata,Independent House,Unfurnished,10393000
+2020,5,5,19,18,1,Delhi,Villa,Unfurnished,17335000
+2989,4,3,3,28,1,Pune,Apartment,Semi-Furnished,14493000
+1063,5,5,13,26,1,Bangalore,Independent House,Unfurnished,7351000
+1791,5,5,19,28,2,Chennai,Villa,Semi-Furnished,11403000
+3957,5,4,14,1,1,Chennai,Independent House,Furnished,23436000
+3958,4,3,7,16,2,Pune,Independent House,Unfurnished,20419000
+3684,4,3,14,10,1,Hyderabad,Villa,Unfurnished,24089000
+2136,5,5,19,10,1,Chennai,Independent House,Furnished,12644000
+3499,2,2,13,20,0,Hyderabad,Villa,Furnished,23059000
+3652,3,2,8,15,1,Hyderabad,Apartment,Unfurnished,18551000
+1198,3,2,7,1,1,Kolkata,Independent House,Furnished,6552000
+2660,3,2,16,1,0,Hyderabad,Apartment,Semi-Furnished,14137000
+501,4,3,1,22,2,Mumbai,Independent House,Furnished,5100000
+1141,4,3,2,7,2,Kolkata,Independent House,Furnished,6692000
+2767,2,1,7,12,1,Bangalore,Independent House,Unfurnished,18129000
+2089,3,3,11,9,2,Bangalore,Villa,Semi-Furnished,16398000
+1354,3,3,0,7,1,Chennai,Apartment,Furnished,7466000
+2259,5,5,9,29,0,Chennai,Independent House,Semi-Furnished,11794000
+3796,4,3,19,3,0,Hyderabad,Villa,Semi-Furnished,24723000
+2932,3,2,2,14,1,Kolkata,Independent House,Semi-Furnished,14254000
+3974,2,1,5,29,0,Kolkata,Villa,Unfurnished,20233000
+2161,2,1,6,0,0,Mumbai,Independent House,Furnished,18954000
+1653,3,2,19,10,1,Hyderabad,Apartment,Unfurnished,8419000
+1576,4,3,17,6,1,Mumbai,Apartment,Furnished,13052000
+2207,2,2,10,16,0,Hyderabad,Independent House,Furnished,13220000
+3277,5,5,18,26,2,Delhi,Villa,Unfurnished,26640000
+2195,2,1,4,19,2,Delhi,Independent House,Semi-Furnished,15803000
+2233,1,1,18,23,1,Pune,Villa,Semi-Furnished,13230000
+1939,1,1,10,17,1,Hyderabad,Independent House,Furnished,11979000
+2794,4,4,11,21,2,Kolkata,Villa,Unfurnished,15094000
+1335,3,2,9,28,0,Chennai,Apartment,Semi-Furnished,6657000
+702,4,3,7,21,2,Bangalore,Independent House,Semi-Furnished,4940000
+3755,4,4,8,11,2,Pune,Apartment,Furnished,19522000
+622,4,4,3,8,2,Chennai,Apartment,Furnished,3878000
+900,4,3,4,4,2,Delhi,Independent House,Unfurnished,7429000
+1266,5,4,7,9,1,Hyderabad,Independent House,Furnished,8642000
+793,5,5,8,3,1,Pune,Villa,Semi-Furnished,6594000
+2827,2,2,14,4,0,Hyderabad,Villa,Semi-Furnished,18360000
+3431,1,1,14,27,0,Delhi,Apartment,Semi-Furnished,22344000
+697,4,4,15,27,0,Pune,Villa,Semi-Furnished,4714000
+3529,2,1,13,9,0,Delhi,Villa,Unfurnished,28131000
+2430,1,1,7,10,2,Mumbai,Independent House,Unfurnished,19537000
+3299,3,2,17,20,1,Delhi,Villa,Furnished,28473000
+2691,5,4,9,23,1,Kolkata,Apartment,Furnished,12706000
+1108,1,1,19,9,0,Kolkata,Villa,Furnished,6296000
+3772,3,3,5,27,0,Hyderabad,Apartment,Unfurnished,19054000
+1647,1,1,11,7,2,Bangalore,Independent House,Semi-Furnished,11372000
+686,5,5,1,1,2,Delhi,Apartment,Furnished,6354000
+3897,5,5,6,22,0,Chennai,Villa,Semi-Furnished,23950000
+3011,2,2,15,7,1,Kolkata,Independent House,Furnished,14802000
+3920,4,4,2,15,1,Bangalore,Villa,Furnished,32306000
+2294,1,1,12,26,1,Mumbai,Independent House,Furnished,19266000
+1159,1,1,2,21,0,Pune,Independent House,Furnished,6283000
+3311,3,3,17,4,1,Pune,Villa,Furnished,21400000
+3502,5,4,10,26,2,Kolkata,Villa,Semi-Furnished,18885000
+2455,1,1,7,24,2,Bangalore,Independent House,Furnished,17214000
+2950,5,5,5,28,0,Kolkata,Independent House,Semi-Furnished,14251000
+1869,1,1,0,2,2,Pune,Villa,Unfurnished,10785000
+2486,2,2,0,11,0,Delhi,Apartment,Furnished,17639000
+2034,4,4,7,12,1,Bangalore,Villa,Semi-Furnished,16250000
+646,1,1,4,12,1,Hyderabad,Independent House,Unfurnished,3463000
+3719,5,4,15,9,1,Delhi,Villa,Unfurnished,30697000
+3411,2,2,10,3,2,Delhi,Apartment,Unfurnished,22360000
+2234,1,1,4,8,0,Delhi,Villa,Semi-Furnished,18245000
+2343,3,2,3,21,1,Hyderabad,Independent House,Furnished,14615000
+988,4,4,5,23,0,Mumbai,Villa,Furnished,10573000
+3476,1,1,13,22,1,Chennai,Independent House,Semi-Furnished,17143000
+2459,2,1,18,26,2,Kolkata,Independent House,Furnished,12005000
+2163,3,3,8,1,2,Pune,Villa,Semi-Furnished,13541000
+3098,2,1,11,18,0,Kolkata,Independent House,Furnished,15246000
+2885,2,1,10,0,2,Bangalore,Independent House,Unfurnished,18471000
+3419,3,3,13,24,2,Mumbai,Apartment,Furnished,27993000
+1140,2,1,15,28,0,Bangalore,Apartment,Semi-Furnished,7064000
+2302,3,2,0,6,1,Kolkata,Apartment,Semi-Furnished,10286000
+3020,1,1,12,16,2,Pune,Apartment,Unfurnished,14194000
+2469,3,3,12,2,0,Hyderabad,Independent House,Semi-Furnished,15366000
+2698,3,3,1,19,2,Kolkata,Villa,Furnished,15836000
+1938,4,3,3,19,2,Delhi,Independent House,Furnished,15704000
+3869,3,3,5,20,2,Kolkata,Independent House,Unfurnished,17952000
+2134,3,2,4,29,2,Delhi,Independent House,Semi-Furnished,15637000
+762,1,1,2,2,0,Hyderabad,Villa,Unfurnished,4835000
+2287,4,3,0,2,0,Kolkata,Apartment,Furnished,10630000
+2691,5,4,3,16,0,Mumbai,Independent House,Unfurnished,22036000
+2893,1,1,19,6,2,Mumbai,Independent House,Semi-Furnished,23688000
+1123,1,1,1,26,2,Bangalore,Apartment,Unfurnished,6592000
+1516,5,4,4,25,2,Hyderabad,Independent House,Semi-Furnished,9034000
+1380,3,3,2,13,0,Mumbai,Villa,Semi-Furnished,13500000
+2549,2,2,8,16,2,Kolkata,Independent House,Furnished,12800000
+3444,4,3,19,17,1,Hyderabad,Independent House,Furnished,21224000
+1827,2,1,5,12,2,Pune,Apartment,Furnished,9182000
+2801,5,5,17,19,1,Delhi,Independent House,Semi-Furnished,22106000
+952,1,1,5,28,2,Kolkata,Independent House,Unfurnished,4688000
+3608,1,1,18,19,0,Delhi,Villa,Semi-Furnished,28937000
+1683,4,4,11,20,2,Delhi,Apartment,Furnished,12466000
+3562,1,1,10,26,1,Hyderabad,Apartment,Furnished,18849000
+2556,1,1,1,17,1,Hyderabad,Villa,Unfurnished,15611000
+3804,4,3,14,3,2,Bangalore,Independent House,Furnished,27300000
+3670,4,4,11,0,1,Delhi,Apartment,Furnished,26261000
+2182,5,5,11,17,1,Bangalore,Apartment,Furnished,14715000
+3363,1,1,8,0,0,Delhi,Independent House,Unfurnished,23893000
+2755,1,1,1,25,2,Bangalore,Independent House,Semi-Furnished,18626000
+1654,5,5,2,25,2,Bangalore,Apartment,Furnished,11926000
+903,3,2,11,12,2,Pune,Independent House,Unfurnished,4968000
+2699,3,3,15,19,1,Bangalore,Apartment,Furnished,17821000
+2601,3,2,0,19,2,Hyderabad,Independent House,Unfurnished,14930000
+3691,5,5,2,22,2,Bangalore,Independent House,Furnished,26733000
+2196,1,1,19,9,0,Delhi,Villa,Unfurnished,17299000
+1127,5,4,1,26,0,Bangalore,Independent House,Furnished,9129000
+1086,5,4,8,10,0,Mumbai,Villa,Semi-Furnished,11371000
+2148,3,2,18,8,1,Chennai,Independent House,Furnished,12482000
+1943,2,1,14,8,2,Delhi,Apartment,Unfurnished,12524000
+1945,1,1,17,4,0,Mumbai,Apartment,Furnished,15034000
+603,3,3,10,25,0,Delhi,Independent House,Semi-Furnished,4547000
+753,2,1,15,0,0,Hyderabad,Independent House,Furnished,4931000
+3798,2,2,16,16,2,Chennai,Apartment,Unfurnished,17272000
+3683,4,3,4,21,2,Chennai,Independent House,Unfurnished,19047000
+3057,1,1,11,1,2,Hyderabad,Villa,Semi-Furnished,19581000
+1996,2,2,10,23,1,Chennai,Villa,Unfurnished,11223000
+598,3,2,14,12,1,Hyderabad,Villa,Furnished,5007000
+2700,4,4,2,8,0,Mumbai,Villa,Furnished,27519000
+2384,1,1,0,28,2,Pune,Villa,Furnished,14379000
+3461,5,5,19,3,0,Delhi,Independent House,Unfurnished,24999000
+2419,3,3,15,4,2,Hyderabad,Independent House,Furnished,14992000
+1377,2,1,1,10,2,Delhi,Villa,Furnished,12187000
+837,2,1,1,23,2,Mumbai,Independent House,Furnished,7638000
+3369,3,3,2,18,1,Pune,Independent House,Semi-Furnished,18056000
+3734,2,1,7,20,1,Mumbai,Villa,Unfurnished,33726000
+1456,4,3,14,2,2,Chennai,Independent House,Unfurnished,8049000
+2204,1,1,6,11,0,Delhi,Independent House,Unfurnished,15459000
+660,4,3,5,25,2,Kolkata,Independent House,Semi-Furnished,3563000
+2103,2,2,8,18,2,Pune,Villa,Unfurnished,12211000
+3348,5,5,19,18,0,Chennai,Independent House,Semi-Furnished,18572000
+897,1,1,0,12,2,Pune,Apartment,Semi-Furnished,4663000
+1800,1,1,7,27,0,Chennai,Apartment,Unfurnished,8007000
+1315,3,2,2,6,1,Mumbai,Villa,Furnished,13251000
+2027,3,3,3,14,1,Hyderabad,Apartment,Furnished,11542000
+2419,5,5,14,22,0,Delhi,Villa,Unfurnished,20481000
+1915,1,1,5,6,1,Bangalore,Apartment,Unfurnished,11355000
+1658,5,4,14,25,1,Bangalore,Apartment,Semi-Furnished,11287000
+1718,3,2,2,7,0,Mumbai,Apartment,Unfurnished,13272000
+900,3,2,13,4,1,Delhi,Villa,Semi-Furnished,8720000
+1139,1,1,19,20,2,Delhi,Villa,Unfurnished,9342000
+3604,4,3,13,13,2,Mumbai,Independent House,Furnished,32084000
+3235,2,2,3,3,0,Delhi,Villa,Furnished,28518000
+959,3,3,11,22,1,Hyderabad,Apartment,Unfurnished,5396000
+1454,3,2,16,9,2,Mumbai,Apartment,Semi-Furnished,11410000
+969,4,3,6,19,2,Hyderabad,Villa,Furnished,7401000
+3946,4,3,8,14,1,Delhi,Villa,Semi-Furnished,33070000
+1545,5,5,2,17,1,Mumbai,Villa,Unfurnished,14774000
+3297,5,4,12,19,2,Delhi,Independent House,Unfurnished,23955000
+2193,2,1,14,12,2,Mumbai,Apartment,Furnished,17889000
+2585,2,2,17,28,0,Delhi,Independent House,Unfurnished,17394000
+2777,1,1,18,7,0,Hyderabad,Independent House,Furnished,17046000
+3936,5,5,0,8,2,Kolkata,Apartment,Semi-Furnished,18023000
+1062,3,2,5,15,0,Hyderabad,Apartment,Furnished,5982000
+2985,5,5,1,18,2,Delhi,Villa,Furnished,27015000
+2299,3,2,13,15,2,Mumbai,Villa,Semi-Furnished,22150000
+3854,4,3,5,6,0,Bangalore,Independent House,Furnished,28074000
+2574,5,5,13,13,0,Hyderabad,Villa,Furnished,18873000
+725,4,4,3,27,1,Hyderabad,Villa,Unfurnished,4853000
+3848,2,1,7,13,1,Chennai,Apartment,Semi-Furnished,18341000
+1297,2,2,2,24,1,Bangalore,Apartment,Furnished,8360000
+2831,1,1,18,26,2,Delhi,Villa,Semi-Furnished,23155000
+3426,5,5,13,3,0,Kolkata,Apartment,Semi-Furnished,15278000
+1459,4,4,19,25,2,Mumbai,Villa,Furnished,15840000
+2004,3,2,16,14,0,Chennai,Apartment,Unfurnished,9810000
+952,2,1,7,2,2,Delhi,Apartment,Semi-Furnished,6558000
+3567,2,2,13,4,1,Pune,Apartment,Furnished,17545000
+1315,3,3,5,0,1,Kolkata,Apartment,Semi-Furnished,6209000
+1158,4,4,15,2,1,Hyderabad,Villa,Unfurnished,8627000
+1046,4,4,18,14,2,Pune,Independent House,Unfurnished,6350000
+1715,5,4,13,23,0,Hyderabad,Apartment,Unfurnished,9655000
+3620,5,4,18,26,0,Hyderabad,Villa,Furnished,25467000
+516,1,1,2,7,1,Pune,Villa,Furnished,3743000
+3743,2,2,9,28,1,Kolkata,Apartment,Unfurnished,15442000
+1743,5,5,18,3,1,Pune,Independent House,Furnished,10440000
+2705,4,3,8,1,1,Delhi,Apartment,Unfurnished,17948000
+3024,3,3,19,28,0,Chennai,Villa,Furnished,19182000
+1569,4,3,12,23,2,Chennai,Independent House,Unfurnished,8582000
+3944,2,2,6,23,2,Pune,Villa,Semi-Furnished,23446000
+3065,4,3,13,9,2,Delhi,Apartment,Unfurnished,20184000
+2646,1,1,8,3,2,Chennai,Independent House,Unfurnished,13256000
+2268,2,1,18,2,1,Delhi,Villa,Furnished,19981000
+1560,3,3,14,1,1,Delhi,Villa,Furnished,14501000
+2827,1,1,19,24,1,Hyderabad,Villa,Furnished,18782000
+3920,2,2,13,16,2,Chennai,Apartment,Furnished,19504000
+3044,3,2,5,22,1,Chennai,Independent House,Furnished,16473000
+801,1,1,3,20,1,Hyderabad,Apartment,Furnished,4667000
+680,1,1,7,23,0,Pune,Apartment,Semi-Furnished,2981000
+1106,2,1,16,19,0,Hyderabad,Apartment,Unfurnished,6086000
+3670,5,5,8,22,1,Chennai,Independent House,Unfurnished,19681000
+1199,1,1,0,12,0,Chennai,Apartment,Unfurnished,5421000
+1492,1,1,19,4,0,Kolkata,Apartment,Semi-Furnished,6194000
+1639,3,2,13,29,1,Pune,Apartment,Unfurnished,7090000
+690,4,4,10,20,1,Hyderabad,Apartment,Semi-Furnished,3869000
+2800,2,1,2,29,1,Mumbai,Villa,Semi-Furnished,25615000
+1480,2,1,8,8,1,Mumbai,Apartment,Semi-Furnished,11801000
+3475,5,5,13,24,2,Pune,Villa,Unfurnished,20900000
+2506,5,5,8,28,2,Hyderabad,Apartment,Semi-Furnished,13893000
+1684,2,2,3,24,1,Hyderabad,Independent House,Unfurnished,8740000
+3827,5,5,3,27,0,Delhi,Villa,Unfurnished,30728000
+3894,3,3,7,21,1,Chennai,Villa,Furnished,24611000
+627,2,2,1,5,1,Bangalore,Villa,Furnished,5699000
+2565,5,4,8,4,0,Kolkata,Villa,Semi-Furnished,14683000
+2316,2,1,13,24,2,Pune,Independent House,Semi-Furnished,12300000
+2258,4,3,8,9,1,Bangalore,Apartment,Unfurnished,14545000
+3113,1,1,15,7,1,Bangalore,Villa,Semi-Furnished,23767000
+1069,2,1,16,6,2,Pune,Independent House,Semi-Furnished,6117000
+1846,1,1,15,6,2,Hyderabad,Villa,Unfurnished,11999000
+2395,5,4,11,5,0,Pune,Apartment,Semi-Furnished,12900000
+3233,1,1,2,20,2,Bangalore,Villa,Semi-Furnished,23901000
+1125,2,1,10,28,2,Chennai,Independent House,Unfurnished,6005000
+3859,4,4,13,19,2,Kolkata,Apartment,Unfurnished,16495000
+3401,5,5,17,2,0,Kolkata,Independent House,Furnished,17965000
+2186,2,1,4,18,2,Chennai,Apartment,Unfurnished,9970000
+3509,5,4,15,21,2,Chennai,Apartment,Furnished,18151000
+654,3,2,19,14,0,Hyderabad,Apartment,Semi-Furnished,4058000
+3037,1,1,4,3,2,Mumbai,Villa,Unfurnished,28773000
+1909,3,3,2,27,2,Pune,Independent House,Unfurnished,10236000
+1284,2,1,11,11,0,Kolkata,Independent House,Unfurnished,5763000
+3675,4,4,0,5,1,Chennai,Independent House,Semi-Furnished,19681000
+3964,5,5,8,18,0,Pune,Apartment,Furnished,20123000
+745,1,1,8,3,2,Kolkata,Villa,Semi-Furnished,3893000
+3747,5,5,3,14,2,Chennai,Apartment,Semi-Furnished,18458000
+3610,2,2,2,8,2,Kolkata,Independent House,Unfurnished,16907000
+2000,5,4,16,4,0,Hyderabad,Villa,Furnished,14454000
+2205,1,1,1,12,2,Mumbai,Villa,Semi-Furnished,21083000
+3306,2,2,0,22,2,Mumbai,Villa,Unfurnished,30313000
+1037,5,4,7,25,0,Chennai,Independent House,Semi-Furnished,5894000
+2390,4,4,12,17,1,Kolkata,Villa,Semi-Furnished,13482000
+2341,2,2,14,29,1,Hyderabad,Villa,Unfurnished,15208000
+1420,2,1,7,29,2,Delhi,Apartment,Unfurnished,9346000
+2955,4,3,11,4,0,Pune,Apartment,Furnished,15266000
+1024,3,2,11,24,2,Pune,Villa,Semi-Furnished,6512000
+3375,1,1,13,15,0,Bangalore,Villa,Unfurnished,24790000
+2029,3,2,14,26,0,Hyderabad,Apartment,Unfurnished,10180000
+3450,5,5,14,18,1,Kolkata,Apartment,Furnished,15593000
+535,4,3,8,13,1,Bangalore,Apartment,Furnished,4841000
+1184,3,3,18,24,0,Chennai,Independent House,Unfurnished,6369000
+519,2,1,19,29,2,Kolkata,Independent House,Furnished,2902000
+2868,5,4,7,15,1,Bangalore,Apartment,Unfurnished,17740000
+3059,5,4,18,26,2,Mumbai,Villa,Semi-Furnished,29385000
+899,3,2,5,14,1,Pune,Apartment,Furnished,4880000
+3201,3,3,19,21,1,Kolkata,Independent House,Semi-Furnished,14854000
+1471,4,3,18,3,2,Bangalore,Villa,Semi-Furnished,13159000
+2406,1,1,3,6,1,Mumbai,Independent House,Semi-Furnished,19546000
+3018,3,3,6,15,1,Hyderabad,Villa,Unfurnished,19108000
+1666,3,2,3,23,2,Bangalore,Independent House,Semi-Furnished,11454000
+1615,2,2,11,21,1,Chennai,Villa,Semi-Furnished,10130000
+3925,5,4,12,20,1,Chennai,Villa,Semi-Furnished,23942000
+1333,1,1,2,21,1,Chennai,Villa,Unfurnished,7159000
+2323,2,1,11,20,2,Kolkata,Villa,Semi-Furnished,12921000
+3274,4,4,1,7,0,Pune,Independent House,Semi-Furnished,17841000
+2482,4,3,1,16,2,Bangalore,Independent House,Furnished,18367000
+1353,3,2,8,15,0,Hyderabad,Villa,Unfurnished,9118000
+550,3,2,0,26,1,Bangalore,Villa,Semi-Furnished,5273000
+1074,4,4,7,22,0,Pune,Independent House,Furnished,7140000
+3761,3,3,5,9,2,Mumbai,Villa,Unfurnished,34618000
+1648,1,1,5,9,2,Pune,Villa,Unfurnished,10157000
+2697,3,3,17,26,1,Chennai,Villa,Unfurnished,15892000
+2861,5,4,16,1,0,Kolkata,Apartment,Unfurnished,12872000
+3117,3,2,11,29,1,Mumbai,Villa,Unfurnished,27958000
+3913,2,1,5,8,1,Kolkata,Apartment,Unfurnished,16182000
+2852,1,1,7,16,2,Chennai,Villa,Semi-Furnished,16570000
+2215,2,1,18,10,0,Delhi,Independent House,Semi-Furnished,16421000
+1181,2,1,9,9,0,Pune,Apartment,Semi-Furnished,6094000
+1337,5,4,0,21,0,Pune,Apartment,Semi-Furnished,6352000
+1577,1,1,12,24,0,Hyderabad,Villa,Furnished,10437000
+3550,1,1,16,16,1,Bangalore,Villa,Semi-Furnished,27294000
+2991,1,1,2,3,1,Mumbai,Apartment,Unfurnished,21774000
+3160,1,1,7,15,2,Kolkata,Independent House,Semi-Furnished,14991000
+3540,1,1,13,19,1,Mumbai,Independent House,Semi-Furnished,29108000
+2811,5,5,2,14,1,Hyderabad,Villa,Unfurnished,18808000
+3624,3,3,15,24,2,Hyderabad,Independent House,Semi-Furnished,20929000
+2095,2,1,12,26,2,Kolkata,Independent House,Semi-Furnished,9531000
+3551,1,1,19,20,2,Bangalore,Villa,Semi-Furnished,26699000
+504,3,2,16,4,1,Kolkata,Independent House,Furnished,3505000
+1626,3,2,12,5,1,Kolkata,Villa,Semi-Furnished,9379000
+1719,2,2,5,16,2,Chennai,Apartment,Unfurnished,8139000
+1273,5,5,16,0,2,Bangalore,Villa,Unfurnished,10969000
+1376,4,3,13,24,2,Pune,Apartment,Semi-Furnished,7054000
+1491,4,3,16,18,1,Chennai,Apartment,Semi-Furnished,7997000
+3431,3,3,7,3,1,Delhi,Independent House,Semi-Furnished,25273000
+3921,2,1,10,16,0,Bangalore,Independent House,Unfurnished,25038000
+546,4,3,19,8,1,Hyderabad,Independent House,Unfurnished,4203000
+3414,3,2,0,23,1,Chennai,Villa,Furnished,21171000
+3370,5,4,6,1,1,Bangalore,Independent House,Furnished,24838000
+3483,4,4,16,7,2,Mumbai,Apartment,Furnished,28749000
+3203,3,2,9,14,1,Kolkata,Independent House,Unfurnished,14863000
+768,3,2,10,6,2,Delhi,Independent House,Furnished,6750000
+869,1,1,8,26,0,Pune,Villa,Semi-Furnished,4527000
+1135,5,5,8,5,0,Kolkata,Villa,Semi-Furnished,7288000
+1629,1,1,4,0,2,Mumbai,Apartment,Unfurnished,12362000
+2193,2,2,16,14,2,Mumbai,Villa,Furnished,21565000
+2182,1,1,8,22,2,Delhi,Independent House,Semi-Furnished,15794000
+1156,1,1,16,25,1,Pune,Villa,Unfurnished,6576000
+619,4,4,18,6,0,Hyderabad,Apartment,Furnished,4315000
+1330,3,2,6,28,2,Chennai,Independent House,Semi-Furnished,7568000
+2310,5,4,8,29,1,Pune,Apartment,Furnished,12164000
+1581,1,1,6,24,0,Bangalore,Villa,Unfurnished,11879000
+2474,5,4,12,16,1,Mumbai,Villa,Furnished,25086000
+1869,1,1,10,1,0,Bangalore,Apartment,Unfurnished,11239000
+1240,2,2,13,26,1,Hyderabad,Independent House,Furnished,7596000
+616,1,1,18,8,0,Bangalore,Villa,Semi-Furnished,4576000
+2353,4,4,10,28,0,Pune,Villa,Unfurnished,14210000
+3338,3,2,12,8,1,Bangalore,Independent House,Unfurnished,22892000
+1650,2,1,13,12,2,Hyderabad,Villa,Unfurnished,10786000
+3964,1,1,12,5,0,Hyderabad,Apartment,Furnished,21575000
+2431,5,4,0,5,2,Hyderabad,Villa,Furnished,17884000
+1512,2,1,7,19,1,Pune,Villa,Semi-Furnished,8842000
+2164,2,2,11,19,2,Hyderabad,Independent House,Unfurnished,11710000
+1581,1,1,18,20,2,Mumbai,Apartment,Unfurnished,11391000
+1133,2,2,11,2,2,Kolkata,Independent House,Furnished,5848000
+1012,5,5,7,16,2,Hyderabad,Villa,Furnished,8820000
+3349,2,1,7,16,2,Bangalore,Villa,Semi-Furnished,25673000
+1619,5,4,12,11,0,Chennai,Independent House,Semi-Furnished,9244000
+1641,1,1,11,15,0,Bangalore,Independent House,Furnished,11743000
+1059,3,2,15,14,0,Chennai,Independent House,Unfurnished,5428000
+987,2,1,0,12,1,Bangalore,Apartment,Semi-Furnished,6026000
+3808,3,3,12,22,2,Pune,Villa,Furnished,23991000
+1396,5,4,6,0,0,Bangalore,Independent House,Furnished,11317000
+3843,2,1,4,16,1,Pune,Villa,Unfurnished,22092000
+1712,4,4,7,2,0,Pune,Apartment,Furnished,9394000
+1203,3,3,13,25,0,Hyderabad,Apartment,Furnished,6865000
+1970,2,1,12,14,2,Mumbai,Apartment,Semi-Furnished,15172000
+1080,3,3,14,3,1,Chennai,Apartment,Furnished,6189000
+3337,2,1,16,3,2,Hyderabad,Villa,Furnished,22821000
+3408,1,1,14,17,2,Hyderabad,Apartment,Semi-Furnished,17642000
+2794,3,3,19,16,0,Kolkata,Apartment,Unfurnished,11539000
+3647,4,3,17,18,2,Pune,Independent House,Unfurnished,19017000
+653,4,4,17,10,1,Pune,Apartment,Semi-Furnished,3866000
+2179,5,5,1,19,2,Chennai,Independent House,Semi-Furnished,13084000
+1496,2,2,3,2,2,Bangalore,Apartment,Unfurnished,9385000
+3657,3,3,0,7,2,Bangalore,Apartment,Unfurnished,21757000
+3244,5,5,3,13,0,Hyderabad,Independent House,Unfurnished,18690000
+3856,3,3,17,25,1,Delhi,Apartment,Unfurnished,24949000
+1743,2,1,4,0,0,Delhi,Villa,Unfurnished,14728000
+1592,4,3,18,13,0,Bangalore,Villa,Semi-Furnished,12760000
+3618,1,1,14,1,0,Delhi,Apartment,Furnished,24450000
+1508,4,3,7,28,0,Kolkata,Villa,Unfurnished,8448000
+2641,5,4,19,22,0,Bangalore,Independent House,Unfurnished,17499000
+2273,1,1,16,3,1,Pune,Apartment,Furnished,11310000
+1457,5,5,0,23,2,Hyderabad,Apartment,Furnished,8797000
+3559,2,1,11,26,0,Mumbai,Independent House,Furnished,30475000
+952,1,1,18,28,0,Hyderabad,Independent House,Furnished,5686000
+1727,5,4,14,18,1,Bangalore,Independent House,Furnished,12950000
+3459,2,2,8,5,1,Kolkata,Apartment,Furnished,15615000
+2765,4,4,6,24,2,Bangalore,Independent House,Semi-Furnished,19217000
+3021,2,1,1,0,1,Hyderabad,Independent House,Furnished,18386000
+2979,3,2,8,16,2,Kolkata,Villa,Furnished,17141000
+2888,2,2,9,7,0,Kolkata,Villa,Semi-Furnished,15705000
+1050,2,1,1,18,0,Kolkata,Apartment,Furnished,4970000
+2135,3,2,18,20,2,Chennai,Villa,Unfurnished,12877000
+1812,5,4,10,0,1,Bangalore,Villa,Unfurnished,14911000
+3825,5,5,12,4,2,Delhi,Independent House,Furnished,29757000
+2257,2,2,9,26,1,Delhi,Independent House,Semi-Furnished,16369000
+856,3,2,13,15,0,Bangalore,Villa,Unfurnished,6966000
+2570,3,2,17,5,1,Bangalore,Villa,Semi-Furnished,20503000
+2285,4,3,18,7,2,Chennai,Villa,Unfurnished,13927000
+3069,5,5,8,12,2,Delhi,Apartment,Furnished,21991000
+2281,1,1,6,15,0,Bangalore,Apartment,Semi-Furnished,13608000
+3671,5,4,2,29,1,Bangalore,Apartment,Semi-Furnished,23048000
+3349,5,4,19,2,1,Chennai,Villa,Semi-Furnished,21303000
+3751,4,3,5,18,1,Chennai,Villa,Unfurnished,21846000
+3794,1,1,1,11,0,Hyderabad,Apartment,Unfurnished,19123000
+3309,4,3,5,15,1,Chennai,Apartment,Unfurnished,15668000
+2989,1,1,2,26,2,Mumbai,Villa,Furnished,29083000
+2131,2,2,15,10,1,Delhi,Independent House,Unfurnished,15238000
+3316,1,1,7,9,0,Hyderabad,Apartment,Furnished,18092000
+1515,4,4,1,24,1,Mumbai,Villa,Semi-Furnished,14998000
+1848,5,4,16,19,1,Bangalore,Villa,Semi-Furnished,15844000
+1015,1,1,8,3,2,Bangalore,Independent House,Furnished,7303000
+3587,1,1,11,11,1,Hyderabad,Villa,Unfurnished,22625000
+3339,3,3,2,22,2,Chennai,Villa,Furnished,20895000
+835,5,5,10,1,2,Kolkata,Apartment,Semi-Furnished,4649000
+2282,2,2,0,23,0,Kolkata,Apartment,Semi-Furnished,9635000
+2805,4,3,12,21,2,Bangalore,Independent House,Furnished,20468000
+996,2,2,14,18,2,Kolkata,Independent House,Unfurnished,5819000
+1395,5,4,4,24,0,Pune,Villa,Unfurnished,8704000
+2707,1,1,16,4,2,Hyderabad,Apartment,Furnished,14619000
+1351,1,1,5,7,0,Mumbai,Independent House,Furnished,11816000
+2187,5,4,10,6,1,Hyderabad,Independent House,Unfurnished,12529000
+2431,1,1,17,13,0,Delhi,Independent House,Semi-Furnished,17461000
+3237,1,1,3,23,2,Chennai,Villa,Furnished,19805000
+2927,1,1,2,22,0,Chennai,Apartment,Unfurnished,13320000
+2068,4,3,12,2,2,Hyderabad,Independent House,Unfurnished,12729000
+1456,4,4,8,17,1,Bangalore,Apartment,Semi-Furnished,9451000
+3238,3,2,5,15,0,Bangalore,Independent House,Semi-Furnished,21881000
+3998,2,2,11,22,1,Pune,Independent House,Semi-Furnished,20477000
+2136,5,5,1,18,2,Pune,Apartment,Semi-Furnished,10679000
+1791,5,4,2,18,2,Chennai,Apartment,Semi-Furnished,9435000
+1940,5,5,2,17,1,Pune,Apartment,Furnished,10132000
+1691,3,2,11,19,0,Mumbai,Villa,Unfurnished,15570000
+1566,4,4,14,15,0,Pune,Independent House,Furnished,8982000
+784,3,2,8,7,2,Mumbai,Villa,Furnished,8791000
+2944,5,5,7,27,1,Pune,Apartment,Furnished,15799000
+511,2,1,10,0,1,Chennai,Independent House,Furnished,2971000
+2130,1,1,15,16,0,Chennai,Villa,Furnished,12472000
+3873,4,3,3,11,0,Mumbai,Independent House,Semi-Furnished,32339000
+3824,4,3,0,29,0,Hyderabad,Villa,Semi-Furnished,24897000
+3046,3,3,6,20,1,Chennai,Apartment,Unfurnished,14293000
+1253,4,3,1,10,0,Hyderabad,Villa,Furnished,9178000
+2582,5,5,4,4,0,Bangalore,Independent House,Unfurnished,17776000
+3274,5,5,6,26,2,Mumbai,Independent House,Semi-Furnished,27940000
+3396,3,3,3,11,0,Kolkata,Independent House,Semi-Furnished,16507000
+589,5,4,4,16,0,Chennai,Independent House,Semi-Furnished,3380000
+1275,2,2,0,5,1,Delhi,Apartment,Furnished,9088000
+3152,3,3,0,0,1,Bangalore,Villa,Furnished,26024000
+3517,2,2,14,4,2,Hyderabad,Apartment,Semi-Furnished,18346000
+2125,1,1,19,24,0,Chennai,Apartment,Unfurnished,10047000
+3569,2,1,18,27,2,Mumbai,Apartment,Unfurnished,25771000
+917,1,1,9,13,1,Kolkata,Independent House,Semi-Furnished,4399000
+614,1,1,17,4,2,Pune,Independent House,Unfurnished,3707000
+1116,2,1,2,21,1,Kolkata,Independent House,Semi-Furnished,5142000
+3767,3,3,10,23,2,Delhi,Villa,Unfurnished,29855000
+1325,5,5,14,26,2,Hyderabad,Independent House,Semi-Furnished,8469000
+2149,5,4,10,0,0,Bangalore,Villa,Unfurnished,17423000
+2016,1,1,16,29,2,Kolkata,Independent House,Furnished,9688000
+3646,1,1,16,17,0,Mumbai,Independent House,Semi-Furnished,29551000
+912,3,2,5,15,0,Delhi,Apartment,Semi-Furnished,6618000
+3947,4,3,4,8,0,Mumbai,Apartment,Unfurnished,29059000
+3991,2,1,7,18,0,Chennai,Apartment,Semi-Furnished,18495000
+1228,1,1,1,21,2,Pune,Villa,Semi-Furnished,7314000
+3848,5,4,15,4,1,Bangalore,Villa,Semi-Furnished,30740000
+3568,3,3,19,26,1,Mumbai,Independent House,Furnished,31822000
+3308,2,2,11,1,1,Hyderabad,Villa,Furnished,23164000
+1175,3,2,5,29,2,Chennai,Independent House,Unfurnished,6604000
+3965,2,1,0,14,0,Chennai,Villa,Furnished,24165000
+2392,2,1,3,6,1,Bangalore,Villa,Unfurnished,17690000
+3004,1,1,16,3,2,Chennai,Villa,Furnished,18896000
+3467,3,2,12,0,0,Hyderabad,Apartment,Unfurnished,17864000
+2739,3,3,17,12,1,Mumbai,Villa,Furnished,27238000
+3286,5,4,4,19,0,Bangalore,Apartment,Furnished,21578000
+1622,5,4,2,21,1,Chennai,Apartment,Unfurnished,8284000
+2071,1,1,10,6,1,Chennai,Villa,Semi-Furnished,12480000
+1477,1,1,12,14,1,Hyderabad,Independent House,Semi-Furnished,8639000
+1508,4,3,3,22,0,Pune,Independent House,Furnished,8773000
+2643,5,4,13,13,2,Pune,Independent House,Unfurnished,14185000
+2187,2,1,10,22,0,Kolkata,Villa,Semi-Furnished,11378000
+3210,3,3,9,18,1,Chennai,Independent House,Unfurnished,16151000
+3761,1,1,18,21,0,Mumbai,Apartment,Semi-Furnished,28432000
+536,3,3,17,28,2,Bangalore,Independent House,Unfurnished,4064000
+3940,3,3,5,23,0,Chennai,Villa,Furnished,24368000
+2048,4,4,14,19,2,Delhi,Independent House,Unfurnished,14910000
+2826,5,5,9,28,2,Bangalore,Apartment,Semi-Furnished,18913000
+2764,1,1,4,23,0,Kolkata,Villa,Furnished,14662000
+3414,3,2,4,17,1,Pune,Independent House,Unfurnished,17293000
+1372,1,1,9,9,2,Chennai,Villa,Semi-Furnished,8512000
+2321,2,1,4,8,0,Hyderabad,Villa,Furnished,16068000
+1796,4,3,2,24,2,Delhi,Villa,Unfurnished,15293000
+2609,2,2,5,7,1,Chennai,Independent House,Semi-Furnished,14388000
+1095,1,1,3,25,0,Kolkata,Villa,Unfurnished,5533000
+2403,1,1,17,29,0,Mumbai,Independent House,Unfurnished,18583000
+1228,5,5,8,28,0,Delhi,Apartment,Furnished,9110000
+1865,3,2,16,9,1,Kolkata,Independent House,Furnished,9844000
+896,3,3,12,16,2,Chennai,Apartment,Semi-Furnished,5505000
+1198,2,2,14,1,0,Mumbai,Independent House,Furnished,10440000
+3590,4,4,19,5,2,Delhi,Villa,Semi-Furnished,30948000
+2724,3,3,16,25,2,Mumbai,Independent House,Unfurnished,22283000
+2135,5,5,12,4,1,Mumbai,Villa,Unfurnished,21029000
+895,2,2,15,27,0,Delhi,Apartment,Semi-Furnished,5911000
+2992,2,2,3,29,2,Delhi,Independent House,Unfurnished,20746000
+3804,5,5,4,8,0,Mumbai,Villa,Furnished,38618000
+575,4,3,4,4,0,Kolkata,Apartment,Unfurnished,3325000
+764,5,4,8,17,1,Pune,Apartment,Furnished,5036000
+3002,4,3,16,25,0,Delhi,Independent House,Semi-Furnished,22041000
+2319,5,5,12,19,0,Chennai,Apartment,Semi-Furnished,11521000
+1217,5,5,1,8,2,Bangalore,Villa,Unfurnished,9975000
+3282,1,1,12,16,1,Hyderabad,Apartment,Unfurnished,16642000
+3955,2,1,18,26,0,Mumbai,Apartment,Furnished,30968000
+1350,5,4,2,16,2,Mumbai,Villa,Furnished,14236000
+1890,5,5,9,11,1,Hyderabad,Apartment,Unfurnished,10324000
+643,3,2,1,6,1,Pune,Apartment,Unfurnished,3378000
+1384,2,1,12,26,2,Hyderabad,Apartment,Semi-Furnished,6869000
+3640,3,3,18,2,2,Delhi,Apartment,Semi-Furnished,24353000
+3670,2,1,16,9,2,Hyderabad,Villa,Semi-Furnished,23725000
+895,3,3,13,1,2,Mumbai,Apartment,Unfurnished,7260000
+3596,5,5,11,24,2,Hyderabad,Villa,Unfurnished,23335000
+3495,5,5,11,2,0,Bangalore,Apartment,Unfurnished,21133000
+3438,1,1,10,15,0,Chennai,Apartment,Semi-Furnished,16599000
+1992,3,2,6,1,1,Delhi,Apartment,Unfurnished,13650000
+3722,4,4,3,27,0,Hyderabad,Apartment,Furnished,20237000
+1667,1,1,18,23,0,Mumbai,Villa,Unfurnished,15053000
+3116,3,2,0,9,0,Kolkata,Villa,Unfurnished,16494000
+1562,3,2,2,5,2,Chennai,Villa,Unfurnished,10075000
+2656,1,1,12,21,1,Delhi,Independent House,Unfurnished,18243000
+1565,5,5,14,25,1,Mumbai,Apartment,Unfurnished,12541000
+1709,3,2,1,10,1,Pune,Apartment,Furnished,8752000
+3482,5,5,10,22,1,Bangalore,Villa,Furnished,28408000
+2945,1,1,3,6,0,Pune,Independent House,Unfurnished,14965000
+3794,5,4,18,26,0,Bangalore,Apartment,Semi-Furnished,24041000
+1133,2,2,16,28,2,Hyderabad,Villa,Unfurnished,8187000
+1656,4,3,2,14,1,Delhi,Apartment,Unfurnished,10813000
+3734,3,2,17,5,0,Hyderabad,Apartment,Unfurnished,19313000
+1738,4,4,7,19,0,Bangalore,Villa,Semi-Furnished,13830000
+1232,5,5,18,26,2,Bangalore,Villa,Semi-Furnished,10866000
+734,3,3,4,8,2,Bangalore,Apartment,Semi-Furnished,4795000
+3205,5,5,6,21,2,Chennai,Apartment,Furnished,16348000
+1250,2,1,7,19,0,Mumbai,Villa,Semi-Furnished,11522000
+3135,1,1,4,11,0,Delhi,Apartment,Furnished,21446000
+3580,3,2,16,18,2,Hyderabad,Apartment,Furnished,19616000
+3645,2,2,4,19,1,Hyderabad,Villa,Semi-Furnished,23808000
+1453,2,2,3,2,2,Pune,Apartment,Semi-Furnished,7707000
+3039,3,3,18,14,2,Bangalore,Apartment,Semi-Furnished,19284000
+3460,5,4,1,1,2,Kolkata,Independent House,Furnished,18630000
+3824,2,2,10,29,2,Bangalore,Villa,Unfurnished,28431000
+3801,4,3,12,20,0,Bangalore,Independent House,Semi-Furnished,25508000
+2042,2,2,14,1,1,Kolkata,Independent House,Semi-Furnished,10476000
+1697,5,4,11,21,2,Hyderabad,Independent House,Semi-Furnished,10480000
+2176,5,4,10,2,1,Pune,Apartment,Furnished,12134000
+1691,4,4,6,5,1,Mumbai,Apartment,Furnished,14674000
+2717,2,2,4,14,1,Kolkata,Independent House,Unfurnished,12648000
+1916,5,4,16,26,2,Chennai,Independent House,Semi-Furnished,10408000
+3493,3,2,19,9,0,Delhi,Independent House,Furnished,26545000
+3342,1,1,8,8,2,Kolkata,Apartment,Unfurnished,14282000
+3181,1,1,13,0,1,Mumbai,Independent House,Semi-Furnished,26346000
+1717,1,1,11,15,1,Hyderabad,Independent House,Furnished,10311000
+2040,2,2,5,5,0,Chennai,Villa,Semi-Furnished,12575000
+2576,4,3,16,8,2,Chennai,Villa,Semi-Furnished,16421000
+3736,5,4,18,26,1,Chennai,Apartment,Furnished,19180000
+1945,3,3,18,3,0,Bangalore,Villa,Furnished,16290000
+2886,3,3,15,26,1,Delhi,Villa,Furnished,25093000
+2019,2,2,11,27,0,Hyderabad,Villa,Semi-Furnished,13266000
+1888,1,1,11,1,0,Hyderabad,Apartment,Semi-Furnished,10070000
+2356,2,2,19,28,2,Chennai,Villa,Unfurnished,13594000
+1865,4,3,5,3,1,Hyderabad,Apartment,Semi-Furnished,10781000
+999,4,3,3,0,2,Delhi,Independent House,Furnished,8692000
+2180,5,5,5,18,1,Delhi,Villa,Semi-Furnished,18721000
+1010,5,5,10,25,2,Pune,Apartment,Unfurnished,5342000
+3898,4,4,0,24,1,Kolkata,Villa,Unfurnished,20265000
+716,4,3,14,9,2,Kolkata,Independent House,Furnished,4522000
+1824,4,4,10,20,0,Pune,Apartment,Furnished,9958000
+1655,2,2,18,14,1,Mumbai,Apartment,Unfurnished,12114000
+2327,4,3,17,26,1,Kolkata,Apartment,Unfurnished,10116000
+3641,3,2,16,21,0,Delhi,Independent House,Unfurnished,25448000
+3823,1,1,18,18,2,Delhi,Independent House,Furnished,28832000
+3986,4,4,13,15,1,Kolkata,Independent House,Unfurnished,18251000
+2310,1,1,17,20,1,Delhi,Apartment,Unfurnished,14602000
+2992,2,1,18,26,2,Pune,Independent House,Furnished,16270000
+3423,1,1,14,23,0,Chennai,Villa,Semi-Furnished,19936000
+1705,2,2,14,21,2,Chennai,Independent House,Semi-Furnished,9230000
+2714,3,3,3,3,2,Hyderabad,Apartment,Unfurnished,13935000
+590,2,1,6,1,2,Chennai,Villa,Semi-Furnished,4510000
+1213,2,1,12,29,1,Bangalore,Independent House,Semi-Furnished,8222000
+2381,5,5,2,24,0,Pune,Villa,Semi-Furnished,14884000
+538,4,4,15,12,0,Delhi,Villa,Semi-Furnished,5410000
+3697,4,3,8,27,2,Kolkata,Apartment,Unfurnished,15493000
+672,3,2,7,0,1,Chennai,Villa,Semi-Furnished,4918000
+1152,3,2,19,16,2,Pune,Villa,Semi-Furnished,7673000
+1253,4,3,12,12,1,Chennai,Apartment,Furnished,6451000
+1743,5,4,16,3,1,Mumbai,Apartment,Unfurnished,13593000
+1581,4,3,16,6,1,Delhi,Apartment,Furnished,11685000
+2183,5,4,16,16,1,Mumbai,Villa,Furnished,22659000
+3023,3,2,0,8,0,Delhi,Villa,Unfurnished,24777000
+955,1,1,7,3,1,Pune,Villa,Semi-Furnished,5714000
+1328,3,3,18,18,1,Hyderabad,Apartment,Furnished,7609000
+1394,3,3,5,0,2,Chennai,Independent House,Unfurnished,7753000
+1884,2,2,2,9,2,Chennai,Villa,Semi-Furnished,11364000
+2458,2,1,4,3,0,Bangalore,Independent House,Unfurnished,16104000
+3572,2,2,12,8,2,Kolkata,Apartment,Furnished,16503000
+2934,2,1,14,12,1,Mumbai,Villa,Semi-Furnished,27358000
+2496,5,4,13,13,2,Chennai,Independent House,Semi-Furnished,14146000
+2895,4,4,15,9,0,Pune,Villa,Unfurnished,16849000
+689,1,1,17,5,2,Hyderabad,Villa,Semi-Furnished,4789000
+1004,3,3,10,15,2,Kolkata,Villa,Furnished,6356000
+1714,5,5,2,5,0,Pune,Independent House,Furnished,10954000
+2031,1,1,9,16,0,Mumbai,Apartment,Furnished,15748000
+3940,5,4,9,9,1,Bangalore,Villa,Unfurnished,29501000
+3980,5,5,15,17,2,Chennai,Apartment,Semi-Furnished,19053000
+1323,3,2,11,26,1,Pune,Apartment,Semi-Furnished,6529000
+1428,4,4,1,21,2,Kolkata,Independent House,Semi-Furnished,7654000
+1433,2,2,8,17,2,Delhi,Independent House,Furnished,11366000
+1640,4,4,2,2,1,Hyderabad,Apartment,Semi-Furnished,9442000
+633,3,2,14,19,2,Kolkata,Villa,Furnished,4613000
+2605,3,2,2,26,2,Pune,Independent House,Semi-Furnished,13607000
+1184,3,2,18,20,2,Hyderabad,Villa,Furnished,8991000
+3219,1,1,17,24,0,Chennai,Villa,Semi-Furnished,18103000
+2720,4,4,7,27,1,Delhi,Villa,Unfurnished,21961000
+2352,4,3,16,14,0,Bangalore,Apartment,Unfurnished,13927000
+1314,5,4,7,14,1,Kolkata,Villa,Furnished,8445000
+1672,5,4,6,3,1,Bangalore,Apartment,Furnished,11797000
+579,5,4,6,28,2,Delhi,Apartment,Semi-Furnished,4698000
+3433,3,2,2,26,1,Hyderabad,Villa,Semi-Furnished,22322000
+3784,4,3,0,8,0,Chennai,Villa,Unfurnished,21907000
+702,3,3,3,26,0,Pune,Villa,Semi-Furnished,4416000
+3311,1,1,4,25,0,Delhi,Villa,Furnished,27542000
+1752,5,5,0,18,1,Mumbai,Apartment,Furnished,15091000
+2199,3,3,14,23,0,Hyderabad,Villa,Furnished,15164000
+1750,3,2,4,27,1,Bangalore,Villa,Furnished,14113000
+2182,1,1,12,16,0,Kolkata,Apartment,Furnished,10075000
+2055,2,2,7,10,0,Delhi,Independent House,Unfurnished,14248000
+3973,4,3,7,24,1,Bangalore,Independent House,Unfurnished,25905000
+2594,2,1,4,8,0,Hyderabad,Apartment,Furnished,13841000
+1756,5,5,8,9,2,Bangalore,Independent House,Semi-Furnished,13040000
+3876,3,3,0,17,1,Delhi,Apartment,Furnished,27080000
+2049,1,1,3,19,1,Hyderabad,Villa,Unfurnished,12975000
+1666,1,1,2,12,1,Mumbai,Villa,Furnished,17181000
+3986,4,4,1,7,2,Delhi,Independent House,Unfurnished,28070000
+1896,2,1,7,6,1,Pune,Villa,Unfurnished,11379000
+3830,4,4,8,16,0,Chennai,Independent House,Furnished,21163000
+3203,3,3,1,20,0,Delhi,Independent House,Furnished,24266000
+970,4,4,13,22,0,Hyderabad,Villa,Semi-Furnished,6839000
+3518,1,1,13,14,1,Kolkata,Villa,Unfurnished,17768000
+1535,1,1,3,19,0,Chennai,Independent House,Semi-Furnished,8286000
+1853,5,5,5,14,1,Delhi,Villa,Furnished,17450000
+3283,5,5,10,0,0,Mumbai,Apartment,Unfurnished,24845000
+3331,3,3,2,24,2,Kolkata,Villa,Semi-Furnished,18470000
+1467,2,1,7,13,2,Mumbai,Villa,Semi-Furnished,13686000
+857,4,4,2,4,2,Pune,Apartment,Semi-Furnished,4675000
+3519,3,2,13,10,2,Kolkata,Villa,Furnished,19565000
+3979,5,5,12,15,1,Bangalore,Villa,Furnished,32679000
+1167,4,4,12,1,0,Kolkata,Independent House,Furnished,6810000
+872,5,5,1,7,2,Chennai,Villa,Unfurnished,6498000
+1531,4,4,12,10,1,Kolkata,Villa,Furnished,9671000
+1645,2,2,18,28,2,Hyderabad,Apartment,Unfurnished,8049000
+1871,3,3,5,17,2,Hyderabad,Independent House,Semi-Furnished,11482000
+3223,4,3,15,2,1,Bangalore,Independent House,Semi-Furnished,22550000
+589,1,1,1,29,1,Kolkata,Independent House,Furnished,2935000
+3245,1,1,7,25,0,Mumbai,Villa,Semi-Furnished,29372000
+3887,4,4,16,0,0,Mumbai,Independent House,Furnished,34529000
+3749,4,4,1,10,2,Delhi,Apartment,Unfurnished,24237000
+1039,4,3,9,15,2,Pune,Independent House,Semi-Furnished,6153000
+3279,1,1,15,17,0,Chennai,Apartment,Furnished,16150000
+1368,1,1,5,29,0,Pune,Independent House,Semi-Furnished,6798000
+540,4,3,1,15,1,Kolkata,Independent House,Semi-Furnished,3038000
+1239,5,5,1,22,0,Pune,Apartment,Furnished,6914000
+2446,5,4,12,9,0,Delhi,Independent House,Semi-Furnished,18127000
+3049,2,1,14,17,2,Pune,Independent House,Semi-Furnished,16338000
+3506,3,3,1,5,0,Bangalore,Independent House,Semi-Furnished,23879000
+3716,5,4,6,18,2,Delhi,Villa,Semi-Furnished,31803000
+1724,1,1,2,3,0,Bangalore,Apartment,Unfurnished,10122000
+1428,5,5,7,26,1,Kolkata,Independent House,Semi-Furnished,7410000
+2536,2,2,13,12,0,Delhi,Apartment,Semi-Furnished,16582000
+3008,2,2,6,23,0,Kolkata,Apartment,Furnished,13576000
+3279,3,2,6,13,0,Kolkata,Apartment,Unfurnished,13512000
+3299,5,5,0,2,2,Pune,Independent House,Furnished,19398000
+1424,1,1,16,9,1,Bangalore,Independent House,Furnished,10108000
+3456,1,1,8,5,0,Kolkata,Apartment,Furnished,14734000
+2081,4,4,12,0,2,Bangalore,Villa,Unfurnished,16521000
+3824,1,1,18,22,1,Bangalore,Apartment,Furnished,23903000
+889,3,2,18,23,2,Delhi,Villa,Furnished,8320000
+2117,3,2,16,26,2,Hyderabad,Apartment,Furnished,11500000
+3430,1,1,9,13,1,Pune,Apartment,Semi-Furnished,16361000
+755,1,1,9,7,0,Kolkata,Apartment,Furnished,3459000
+1208,4,3,3,18,2,Bangalore,Independent House,Unfurnished,8584000
+2338,1,1,7,13,2,Chennai,Villa,Unfurnished,13686000
+2444,4,3,19,9,0,Hyderabad,Villa,Semi-Furnished,16895000
+2997,4,4,19,16,0,Kolkata,Apartment,Unfurnished,12907000
+509,1,1,17,8,1,Chennai,Independent House,Unfurnished,2613000
+3371,2,1,13,28,1,Pune,Independent House,Semi-Furnished,16796000
+1297,2,1,17,5,1,Pune,Villa,Furnished,8335000
+3813,4,4,13,10,0,Bangalore,Independent House,Semi-Furnished,26034000
+3822,1,1,19,24,2,Bangalore,Villa,Furnished,30439000
+1376,2,1,14,6,2,Kolkata,Villa,Furnished,8176000
+1528,1,1,3,16,1,Delhi,Villa,Unfurnished,12371000
+3690,1,1,12,27,0,Hyderabad,Independent House,Semi-Furnished,20381000
+1515,1,1,7,27,2,Kolkata,Villa,Unfurnished,7728000
+2324,5,5,17,0,1,Hyderabad,Villa,Unfurnished,16404000
+873,1,1,11,21,2,Bangalore,Apartment,Furnished,5802000
+3636,5,5,13,4,2,Pune,Villa,Unfurnished,22128000
+2693,4,3,1,8,0,Bangalore,Villa,Semi-Furnished,21036000
+723,2,2,17,17,0,Pune,Apartment,Unfurnished,3354000
+1762,2,2,1,23,2,Kolkata,Apartment,Unfurnished,7201000
+2724,2,1,10,26,1,Pune,Independent House,Furnished,14567000
+2302,2,1,8,20,0,Bangalore,Villa,Semi-Furnished,17720000
+1352,2,1,11,1,2,Mumbai,Independent House,Unfurnished,11323000
+3853,2,1,16,28,0,Hyderabad,Independent House,Furnished,22301000
+562,2,2,14,25,0,Chennai,Apartment,Unfurnished,3214000
+1740,4,4,16,10,0,Pune,Independent House,Semi-Furnished,9930000
+3374,1,1,17,26,2,Pune,Villa,Unfurnished,18713000
+3342,3,2,5,27,1,Mumbai,Apartment,Unfurnished,24260000
+1188,5,5,16,5,1,Kolkata,Villa,Furnished,8223000
+1984,3,2,17,25,1,Kolkata,Villa,Unfurnished,11080000
+2133,3,3,7,7,0,Kolkata,Apartment,Furnished,9667000
+2652,1,1,8,3,2,Chennai,Villa,Semi-Furnished,16205000
+3670,1,1,5,17,0,Delhi,Apartment,Unfurnished,23541000
+1010,1,1,4,27,1,Mumbai,Villa,Semi-Furnished,9103000
+884,2,1,11,10,1,Chennai,Apartment,Semi-Furnished,4411000
+904,4,3,10,4,2,Mumbai,Independent House,Unfurnished,7982000
+3370,2,2,0,14,0,Pune,Villa,Furnished,20749000
+1017,4,3,10,27,1,Hyderabad,Apartment,Semi-Furnished,5777000
+975,4,3,18,17,2,Mumbai,Villa,Semi-Furnished,10363000
+2500,3,2,8,1,0,Delhi,Villa,Unfurnished,20808000
+3256,3,3,1,21,0,Bangalore,Villa,Unfurnished,24060000
+2168,4,4,11,10,1,Chennai,Apartment,Unfurnished,10091000
+2393,4,3,3,25,1,Mumbai,Independent House,Unfurnished,19584000
+3318,2,2,3,24,0,Mumbai,Independent House,Unfurnished,26493000
+1960,2,1,17,12,0,Delhi,Independent House,Unfurnished,13971000
+3594,3,2,14,3,1,Hyderabad,Apartment,Furnished,19909000
+3544,1,1,18,21,0,Mumbai,Independent House,Semi-Furnished,28954000
+3224,4,3,12,6,1,Mumbai,Apartment,Furnished,26507000
+1213,2,1,18,28,0,Hyderabad,Villa,Furnished,8288000
+582,3,3,16,10,1,Delhi,Villa,Unfurnished,5371000
+1668,2,1,5,21,2,Chennai,Independent House,Semi-Furnished,8683000
+3656,4,4,15,23,1,Chennai,Apartment,Furnished,18527000
+3649,4,4,11,3,1,Mumbai,Villa,Unfurnished,34620000
+3004,5,4,18,27,2,Hyderabad,Apartment,Unfurnished,15770000
+2401,1,1,4,14,0,Mumbai,Apartment,Semi-Furnished,17841000
+2548,5,5,16,0,2,Kolkata,Villa,Furnished,15717000
+550,3,3,0,22,1,Bangalore,Apartment,Furnished,4301000
+1184,2,2,9,2,0,Chennai,Villa,Furnished,8422000
+1216,3,2,14,13,2,Kolkata,Villa,Unfurnished,7147000
+1969,4,4,10,5,0,Pune,Villa,Semi-Furnished,12585000
+948,5,4,12,17,0,Bangalore,Apartment,Semi-Furnished,6624000
+1380,5,4,4,24,2,Mumbai,Villa,Furnished,13954000
+987,5,4,0,0,0,Delhi,Apartment,Unfurnished,7512000
+2323,3,3,11,5,2,Chennai,Villa,Furnished,15327000
+2581,4,3,10,5,1,Pune,Villa,Semi-Furnished,16260000
+3919,2,1,16,20,0,Bangalore,Independent House,Unfurnished,25181000
+2642,2,1,3,15,1,Chennai,Independent House,Furnished,14330000
+3643,3,2,14,28,1,Hyderabad,Independent House,Furnished,21727000
+2074,5,4,8,4,0,Delhi,Apartment,Unfurnished,14423000
+2701,1,1,19,16,2,Bangalore,Apartment,Semi-Furnished,16455000
+749,3,2,18,9,0,Hyderabad,Villa,Unfurnished,5965000
+1173,3,2,18,27,1,Kolkata,Villa,Furnished,7076000
+937,4,4,11,20,1,Mumbai,Villa,Furnished,9771000
+2665,2,1,4,17,2,Hyderabad,Villa,Furnished,18236000
+1270,3,3,9,6,0,Bangalore,Apartment,Furnished,8525000
+3877,3,2,16,2,1,Bangalore,Villa,Semi-Furnished,29521000
+767,5,5,4,12,1,Kolkata,Villa,Semi-Furnished,5883000
+2484,5,5,15,14,1,Mumbai,Independent House,Furnished,22783000
+1577,1,1,6,19,2,Hyderabad,Villa,Semi-Furnished,10436000
+735,4,3,8,18,1,Hyderabad,Villa,Semi-Furnished,5648000
+888,1,1,2,2,1,Mumbai,Villa,Semi-Furnished,8216000
+3537,5,5,14,3,0,Hyderabad,Apartment,Furnished,20033000
+1262,2,2,15,4,0,Chennai,Independent House,Unfurnished,7022000
+2348,5,5,17,0,1,Mumbai,Villa,Unfurnished,22485000
+2948,4,3,13,3,1,Delhi,Villa,Unfurnished,23656000
+1123,5,5,2,11,0,Bangalore,Independent House,Furnished,8919000
+3314,4,4,11,27,2,Delhi,Villa,Semi-Furnished,27830000
+3874,4,3,8,26,2,Chennai,Apartment,Semi-Furnished,18707000
+3466,4,4,6,23,2,Kolkata,Villa,Furnished,20256000
+3778,4,4,8,9,2,Chennai,Apartment,Furnished,19659000
+1752,4,3,12,22,2,Pune,Apartment,Unfurnished,8732000
+3400,2,2,17,24,2,Pune,Villa,Unfurnished,19965000
+1077,1,1,4,20,2,Pune,Independent House,Furnished,5480000
+2622,3,2,12,28,2,Mumbai,Apartment,Unfurnished,19480000
+934,1,1,3,25,0,Hyderabad,Independent House,Semi-Furnished,5279000
+2650,4,3,1,19,2,Chennai,Villa,Furnished,16753000
+3993,2,1,15,23,2,Delhi,Apartment,Furnished,27052000
+1263,5,5,8,24,2,Kolkata,Villa,Semi-Furnished,7688000
+3285,2,2,8,12,1,Delhi,Independent House,Semi-Furnished,23725000
+3353,4,3,5,22,0,Delhi,Villa,Semi-Furnished,28112000
+1829,2,1,10,13,0,Delhi,Villa,Unfurnished,14513000
+2645,2,2,0,22,0,Kolkata,Apartment,Furnished,11453000
+3345,4,3,3,4,2,Pune,Villa,Unfurnished,19876000
+1858,2,1,12,3,2,Delhi,Villa,Semi-Furnished,16172000
+3406,3,2,12,13,1,Kolkata,Villa,Unfurnished,17966000
+2982,3,3,12,9,0,Kolkata,Apartment,Semi-Furnished,13019000
+946,2,2,1,16,2,Hyderabad,Independent House,Unfurnished,5585000
+2517,5,4,8,9,0,Kolkata,Independent House,Unfurnished,12673000
+1831,4,3,7,25,1,Pune,Villa,Semi-Furnished,11156000
+748,3,3,6,6,1,Delhi,Apartment,Unfurnished,5837000
+665,5,5,3,15,1,Kolkata,Villa,Furnished,5103000
+3531,2,1,17,0,0,Mumbai,Independent House,Unfurnished,28429000
+1858,5,4,2,16,2,Kolkata,Apartment,Unfurnished,9315000
+1519,1,1,5,20,2,Bangalore,Independent House,Furnished,10424000
+1041,3,3,11,28,1,Bangalore,Independent House,Semi-Furnished,7275000
+1258,2,2,11,8,2,Bangalore,Apartment,Furnished,8221000
+3677,4,3,7,5,1,Kolkata,Apartment,Unfurnished,16078000
+2628,2,2,0,18,0,Pune,Villa,Semi-Furnished,15977000
+2680,4,3,3,12,1,Delhi,Villa,Unfurnished,22575000
+1296,2,2,10,2,0,Chennai,Independent House,Unfurnished,7310000
+3447,5,5,2,6,1,Chennai,Apartment,Furnished,17957000
